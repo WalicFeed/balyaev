@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+.astro/
+.output/
+
+# hosting
+.vercel/
+
+# secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# machine-local instructions for the agent
+CLAUDE.local.md
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+npm-debug.log*
+
+# downloaded media staging area (large binaries land in the site's own assets folder)
+inventory/**/raw-media/
