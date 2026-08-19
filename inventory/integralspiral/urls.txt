@@ -1,0 +1,46 @@
+# Адреса, которые обязаны продолжать работать после переезда.
+# Источник: карта сайта, robots.txt и внутренние ссылки. Снято 2026-08-19 22:23.
+
+https://integralspiral.com/
+https://integralspiral.com/page27789187.html
+https://integralspiral.com/greatheart
+https://integralspiral.com/page39382643.html
+https://integralspiral.com/old
+https://integralspiral.com/sd1_2020
+https://integralspiral.com/sd1p2
+https://integralspiral.com/thankyou
+https://integralspiral.com/coachweb
+https://integralspiral.com/director
+https://integralspiral.com/hr
+https://integralspiral.com/psy
+https://integralspiral.com/page10517627.html
+https://integralspiral.com/corp2020
+https://integralspiral.com/vdohampvidohinfo
+https://integralspiral.com/programmasd1
+https://integralspiral.com/page12122285.html
+https://integralspiral.com/start
+https://integralspiral.com/sd1_tp
+https://integralspiral.com/programmsd1_1
+https://integralspiral.com/unicmethod
+https://integralspiral.com/sd_neo_web
+https://integralspiral.com/sd1seminar
+https://integralspiral.com/business
+https://integralspiral.com/newsenses
+https://integralspiral.com/system
+https://integralspiral.com/energy_of_signification
+https://integralspiral.com/india_quest
+https://integralspiral.com/personal
+https://integralspiral.com/business_conference
+https://integralspiral.com/growup
+https://integralspiral.com/tproduct/1-341673771371-dfvd
+
+# Не отвечают уже сейчас — переносить нечего, но знать полезно:
+# https://integralspiral.com/page23822281.html → 404
+# https://integralspiral.com/1 → 404
+# https://integralspiral.com/about → 404
+# https://integralspiral.com/speakers → 404
+# https://integralspiral.com/schedule → 404
+# https://integralspiral.com/tariff → 404
+# https://integralspiral.com/home_en → 404
+# https://integralspiral.com/project → 404
+# https://integralspiral.com/policy → 404

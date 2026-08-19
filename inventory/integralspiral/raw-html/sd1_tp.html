@@ -1,0 +1,1477 @@
+<!DOCTYPE html><html><head><meta charset="utf-8" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!--metatextblock--><title>Лекционный курс "Интегральная спиральная динамика - Уровень 1"</title><meta name="description" content="Погружение в эволюционную модель" /> <meta property="og:url" content="https://integralspiral.com/sd1_tp" /><meta property="og:title" content="Лекционный курс &quot;Интегральная спиральная динамика - Уровень 1&quot;" /><meta property="og:description" content="Погружение в эволюционную модель" /><meta property="og:type" content="website" /><meta property="og:image" content="https://static.tildacdn.com/tild6333-6262-4130-a337-303762353437/deco-iskusstvoa-heli.jpg" /><link rel="canonical" href="https://integralspiral.com/sd1_tp"><!--/metatextblock--><meta name="format-detection" content="telephone=no" /><meta http-equiv="x-dns-prefetch-control" content="on"><link rel="dns-prefetch" href="https://ws.tildacdn.com"><link rel="dns-prefetch" href="https://static.tildacdn.com"><link rel="shortcut icon" href="https://static.tildacdn.com/tild3833-3861-4534-a464-646131386239/favicon4.ico" type="image/x-icon" /><!-- Assets --><script src="https://neo.tildacdn.com/js/tilda-fallback-1.0.min.js" async charset="utf-8"></script><link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-grid-3.0.min.css" type="text/css" media="all" onerror="this.loaderr='y';"/><link rel="stylesheet" href="https://ws.tildacdn.com/project1893944/tilda-blocks-page14367937.min.css?t=1710235658" type="text/css" media="all" onerror="this.loaderr='y';" /><link rel="preconnect" href="https://fonts.gstatic.com"><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&subset=latin,cyrillic" rel="stylesheet"><link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-animation-2.0.min.css" type="text/css" media="all" onerror="this.loaderr='y';" /><link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-cover-1.0.min.css" type="text/css" media="all" onerror="this.loaderr='y';" /><link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-slds-1.4.min.css" type="text/css" media="print" onload="this.media='all';" onerror="this.loaderr='y';" /><noscript><link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-slds-1.4.min.css" type="text/css" media="all" /></noscript><link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-cards-1.0.min.css" type="text/css" media="all" onerror="this.loaderr='y';" /><link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-forms-1.0.min.css" type="text/css" media="all" onerror="this.loaderr='y';" /><link rel="stylesheet" href="https://static.tildacdn.com/css/highlight.min.css" type="text/css" media="all" onerror="this.loaderr='y';" /><link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-popup-1.1.min.css" type="text/css" media="print" onload="this.media='all';" onerror="this.loaderr='y';" /><noscript><link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-popup-1.1.min.css" type="text/css" media="all" /></noscript><script nomodule src="https://static.tildacdn.com/js/tilda-polyfill-1.0.min.js" charset="utf-8"></script><script type="text/javascript">function t_onReady(func) {
+if (document.readyState != 'loading') {
+func();
+} else {
+document.addEventListener('DOMContentLoaded', func);
+}
+}
+function t_onFuncLoad(funcName, okFunc, time) {
+if (typeof window[funcName] === 'function') {
+okFunc();
+} else {
+setTimeout(function() {
+t_onFuncLoad(funcName, okFunc, time);
+},(time || 100));
+}
+}function t_throttle(fn, threshhold, scope) {return function () {fn.apply(scope || this, arguments);};}</script><script src="https://static.tildacdn.com/js/jquery-1.10.2.min.js" charset="utf-8" onerror="this.loaderr='y';"></script> <script src="https://static.tildacdn.com/js/tilda-scripts-3.0.min.js" charset="utf-8" defer onerror="this.loaderr='y';"></script><script src="https://ws.tildacdn.com/project1893944/tilda-blocks-page14367937.min.js?t=1710235658" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-lazyload-1.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-animation-2.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-menu-1.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-cover-1.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-video-1.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-video-processor-1.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-slds-1.4.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/hammer.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-cards-1.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/jquery.touchswipe.min.js" charset="utf-8" onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/highlight.min.js" charset="utf-8" onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-popup-1.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-skiplink-1.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script src="https://static.tildacdn.com/js/tilda-events-1.0.min.js" charset="utf-8" async onerror="this.loaderr='y';"></script><script type="text/javascript">window.dataLayer = window.dataLayer || [];</script><!-- Facebook Pixel Code --><script type="text/javascript" data-tilda-cookie-type="advertising">setTimeout(function(){!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.agent='pltilda';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '433135544238648');
+fbq('track', 'PageView');
+}, 2000);</script><!-- End Facebook Pixel Code --><script type="text/javascript">(function () {
+if((/bot|google|yandex|baidu|bing|msn|duckduckbot|teoma|slurp|crawler|spider|robot|crawling|facebook/i.test(navigator.userAgent))===false && typeof(sessionStorage)!='undefined' && sessionStorage.getItem('visited')!=='y' && document.visibilityState){
+var style=document.createElement('style');
+style.type='text/css';
+style.innerHTML='@media screen and (min-width: 980px) {.t-records {opacity: 0;}.t-records_animated {-webkit-transition: opacity ease-in-out .2s;-moz-transition: opacity ease-in-out .2s;-o-transition: opacity ease-in-out .2s;transition: opacity ease-in-out .2s;}.t-records.t-records_visible {opacity: 1;}}';
+document.getElementsByTagName('head')[0].appendChild(style);
+function t_setvisRecs(){
+var alr=document.querySelectorAll('.t-records');
+Array.prototype.forEach.call(alr, function(el) {
+el.classList.add("t-records_animated");
+});
+setTimeout(function () {
+Array.prototype.forEach.call(alr, function(el) {
+el.classList.add("t-records_visible");
+});
+sessionStorage.setItem("visited", "y");
+}, 400);
+} 
+document.addEventListener('DOMContentLoaded', t_setvisRecs);
+}
+})();</script></head><body class="t-body" style="margin:0;"><!--allrecords--><div id="allrecords" class="t-records" data-hook="blocks-collection-content-node" data-tilda-project-id="1893944" data-tilda-page-id="14367937" data-tilda-page-alias="sd1_tp" data-tilda-formskey="2e2f1645445e87cc18e235048d1cb6c2" data-tilda-lazy="yes" data-tilda-root-zone="com" ><div id="rec236999575" class="r t-rec t-rec_pb_0" style="padding-bottom:0px; " data-animationappear="off" data-record-type="456" ><!-- T456 --><div id="nav236999575marker"></div><div class="tmenu-mobile" ><div class="tmenu-mobile__container"><div class="tmenu-mobile__text t-name t-name_md" field="menu_mob_title">&nbsp;</div><button type="button" 
+class="t-menuburger t-menuburger_first " 
+aria-label="Навигационное меню" 
+aria-expanded="false"><span style="background-color:#000000;"></span><span style="background-color:#000000;"></span><span style="background-color:#000000;"></span><span style="background-color:#000000;"></span></button><script>function t_menuburger_init(recid) {
+var rec = document.querySelector('#rec' + recid);
+if (!rec) return;
+var burger = rec.querySelector('.t-menuburger');
+if (!burger) return;
+var isSecondStyle = burger.classList.contains('t-menuburger_second');
+if (isSecondStyle && !window.isMobile && !('ontouchend' in document)) {
+burger.addEventListener('mouseenter', function() {
+if (burger.classList.contains('t-menuburger-opened')) return;
+burger.classList.remove('t-menuburger-unhovered');
+burger.classList.add('t-menuburger-hovered');
+});
+burger.addEventListener('mouseleave', function() {
+if (burger.classList.contains('t-menuburger-opened')) return;
+burger.classList.remove('t-menuburger-hovered');
+burger.classList.add('t-menuburger-unhovered');
+setTimeout(function() {
+burger.classList.remove('t-menuburger-unhovered');
+}, 300);
+});
+}
+burger.addEventListener('click', function() {
+if (!burger.closest('.tmenu-mobile') &&
+!burger.closest('.t450__burger_container') &&
+!burger.closest('.t466__container') &&
+!burger.closest('.t204__burger') &&
+!burger.closest('.t199__js__menu-toggler')) {
+burger.classList.toggle('t-menuburger-opened');
+burger.classList.remove('t-menuburger-unhovered');
+}
+});
+var menu = rec.querySelector('[data-menu="yes"]');
+if (!menu) return;
+var menuLinks = menu.querySelectorAll('.t-menu__link-item');
+var submenuClassList = ['t978__menu-link_hook', 't978__tm-link', 't966__tm-link', 't794__tm-link', 't-menusub__target-link'];
+Array.prototype.forEach.call(menuLinks, function (link) {
+link.addEventListener('click', function () {
+var isSubmenuHook = submenuClassList.some(function (submenuClass) {
+return link.classList.contains(submenuClass);
+});
+if (isSubmenuHook) return;
+burger.classList.remove('t-menuburger-opened');
+});
+});
+menu.addEventListener('clickedAnchorInTooltipMenu', function () {
+burger.classList.remove('t-menuburger-opened');
+});
+}
+t_onReady(function() {
+t_onFuncLoad('t_menuburger_init', function(){t_menuburger_init('236999575');});
+});</script><style>.t-menuburger {
+position: relative;
+flex-shrink: 0;
+width: 28px;
+height: 20px;
+padding: 0;
+border: none;
+background-color: transparent;
+outline: none;
+-webkit-transform: rotate(0deg);
+transform: rotate(0deg);
+transition: transform .5s ease-in-out;
+cursor: pointer;
+z-index: 999;
+}
+/*---menu burger lines---*/
+.t-menuburger span {
+display: block;
+position: absolute;
+width: 100%;
+opacity: 1;
+left: 0;
+-webkit-transform: rotate(0deg);
+transform: rotate(0deg);
+transition: .25s ease-in-out;
+height: 3px;
+background-color: #000;
+}
+.t-menuburger span:nth-child(1) {
+top: 0px;
+}
+.t-menuburger span:nth-child(2),
+.t-menuburger span:nth-child(3) {
+top: 8px;
+}
+.t-menuburger span:nth-child(4) {
+top: 16px;
+}
+/*menu burger big*/
+.t-menuburger__big {
+width: 42px;
+height: 32px;
+}
+.t-menuburger__big span {
+height: 5px;
+}
+.t-menuburger__big span:nth-child(2),
+.t-menuburger__big span:nth-child(3) {
+top: 13px;
+}
+.t-menuburger__big span:nth-child(4) {
+top: 26px;
+}
+/*menu burger small*/
+.t-menuburger__small {
+width: 22px;
+height: 14px;
+}
+.t-menuburger__small span {
+height: 2px;
+}
+.t-menuburger__small span:nth-child(2),
+.t-menuburger__small span:nth-child(3) {
+top: 6px;
+}
+.t-menuburger__small span:nth-child(4) {
+top: 12px;
+}
+/*menu burger opened*/
+.t-menuburger-opened span:nth-child(1) {
+top: 8px;
+width: 0%;
+left: 50%;
+}
+.t-menuburger-opened span:nth-child(2) {
+-webkit-transform: rotate(45deg);
+transform: rotate(45deg);
+}
+.t-menuburger-opened span:nth-child(3) {
+-webkit-transform: rotate(-45deg);
+transform: rotate(-45deg);
+}
+.t-menuburger-opened span:nth-child(4) {
+top: 8px;
+width: 0%;
+left: 50%;
+}
+.t-menuburger-opened.t-menuburger__big span:nth-child(1) {
+top: 6px;
+}
+.t-menuburger-opened.t-menuburger__big span:nth-child(4) {
+top: 18px;
+}
+.t-menuburger-opened.t-menuburger__small span:nth-child(1),
+.t-menuburger-opened.t-menuburger__small span:nth-child(4) {
+top: 6px;
+}
+/*---menu burger first style---*/
+@media (hover), (min-width:0\0) {
+.t-menuburger_first:hover span:nth-child(1) {
+transform: translateY(1px);
+}
+.t-menuburger_first:hover span:nth-child(4) {
+transform: translateY(-1px);
+}
+.t-menuburger_first.t-menuburger__big:hover span:nth-child(1) {
+transform: translateY(3px);
+}
+.t-menuburger_first.t-menuburger__big:hover span:nth-child(4) {
+transform: translateY(-3px);
+}
+}
+/*---menu burger second style---*/
+.t-menuburger_second span:nth-child(2),
+.t-menuburger_second span:nth-child(3) {
+width: 80%;
+left: 20%;
+right: 0;
+}
+@media (hover), (min-width:0\0) {
+.t-menuburger_second.t-menuburger-hovered span:nth-child(2),
+.t-menuburger_second.t-menuburger-hovered span:nth-child(3) {
+animation: t-menuburger-anim 0.3s ease-out normal forwards;
+}
+.t-menuburger_second.t-menuburger-unhovered span:nth-child(2),
+.t-menuburger_second.t-menuburger-unhovered span:nth-child(3) {
+animation: t-menuburger-anim2 0.3s ease-out normal forwards;
+}
+}
+.t-menuburger_second.t-menuburger-opened span:nth-child(2),
+.t-menuburger_second.t-menuburger-opened span:nth-child(3){
+left: 0;
+right: 0;
+width: 100%!important;
+}
+/*---menu burger third style---*/
+.t-menuburger_third span:nth-child(4) {
+width: 70%;
+left: unset;
+right: 0;
+}
+@media (hover), (min-width:0\0) {
+.t-menuburger_third:not(.t-menuburger-opened):hover span:nth-child(4) {
+width: 100%;
+}
+}
+.t-menuburger_third.t-menuburger-opened span:nth-child(4) {
+width: 0!important;
+right: 50%;
+}
+/*---menu burger fourth style---*/
+.t-menuburger_fourth {
+height: 12px;
+}
+.t-menuburger_fourth.t-menuburger__small {
+height: 8px;
+}
+.t-menuburger_fourth.t-menuburger__big {
+height: 18px;
+}
+.t-menuburger_fourth span:nth-child(2),
+.t-menuburger_fourth span:nth-child(3) {
+top: 4px;
+opacity: 0;
+}
+.t-menuburger_fourth span:nth-child(4) {
+top: 8px;
+}
+.t-menuburger_fourth.t-menuburger__small span:nth-child(2),
+.t-menuburger_fourth.t-menuburger__small span:nth-child(3) {
+top: 3px;
+}
+.t-menuburger_fourth.t-menuburger__small span:nth-child(4) {
+top: 6px;
+}
+.t-menuburger_fourth.t-menuburger__small span:nth-child(2),
+.t-menuburger_fourth.t-menuburger__small span:nth-child(3) {
+top: 3px;
+}
+.t-menuburger_fourth.t-menuburger__small span:nth-child(4) {
+top: 6px;
+}
+.t-menuburger_fourth.t-menuburger__big span:nth-child(2),
+.t-menuburger_fourth.t-menuburger__big span:nth-child(3) {
+top: 6px;
+}
+.t-menuburger_fourth.t-menuburger__big span:nth-child(4) {
+top: 12px;
+}
+@media (hover), (min-width:0\0) {
+.t-menuburger_fourth:not(.t-menuburger-opened):hover span:nth-child(1) {
+transform: translateY(1px);
+}
+.t-menuburger_fourth:not(.t-menuburger-opened):hover span:nth-child(4) {
+transform: translateY(-1px);
+}
+.t-menuburger_fourth.t-menuburger__big:not(.t-menuburger-opened):hover span:nth-child(1) {
+transform: translateY(3px);
+}
+.t-menuburger_fourth.t-menuburger__big:not(.t-menuburger-opened):hover span:nth-child(4) {
+transform: translateY(-3px);
+}
+}
+.t-menuburger_fourth.t-menuburger-opened span:nth-child(1),
+.t-menuburger_fourth.t-menuburger-opened span:nth-child(4) {
+top: 4px;
+}
+.t-menuburger_fourth.t-menuburger-opened span:nth-child(2),
+.t-menuburger_fourth.t-menuburger-opened span:nth-child(3) {
+opacity: 1;
+}
+/*---menu burger animations---*/
+@keyframes t-menuburger-anim {
+0% {
+width: 80%;
+left: 20%;
+right: 0;
+}
+50% {
+width: 100%;
+left: 0;
+right: 0;
+}
+100% {
+width: 80%;
+left: 0;
+right: 20%;
+}
+}
+@keyframes t-menuburger-anim2 {
+0% {
+width: 80%;
+left: 0;
+}
+50% {
+width: 100%;
+right: 0;
+left: 0;
+}
+100% {
+width: 80%;
+left: 20%;
+right: 0;
+}
+}</style> </div></div><style>.tmenu-mobile {
+background-color: #111;
+display: none;
+width: 100%;
+top: 0;
+z-index: 990;
+}
+.tmenu-mobile_positionfixed {
+position: fixed;
+}
+.tmenu-mobile__text {
+color: #fff;
+}
+.tmenu-mobile__container {
+min-height: 64px;
+padding: 20px;
+position: relative;
+box-sizing: border-box;
+display: -webkit-flex;
+display: -ms-flexbox;
+display: flex;
+-webkit-align-items: center;
+-ms-flex-align: center;
+align-items: center;
+-webkit-justify-content: space-between;
+-ms-flex-pack: justify;
+justify-content: space-between;
+}
+.tmenu-mobile__list {
+display: block;
+}
+.tmenu-mobile__burgerlogo {
+display: inline-block;
+font-size: 24px;
+font-weight: 400;
+white-space: nowrap;
+vertical-align: middle;
+}
+.tmenu-mobile__imglogo {
+height: auto;
+display: block;
+max-width: 300px!important;
+box-sizing: border-box;
+padding: 0;
+margin: 0 auto;
+}
+@media screen and (max-width: 980px) {
+.tmenu-mobile__menucontent_hidden {
+display: none;
+height: 100%;
+}
+.tmenu-mobile {
+display: block;
+}
+}
+@media screen and (max-width: 980px) {
+#rec236999575 .t-menuburger {
+-webkit-order: 1;
+-ms-flex-order: 1;
+order: 1;
+}
+}</style><div id="nav236999575" class="t456 t456__positionstatic tmenu-mobile__menucontent_hidden" style="background-color: rgba(0,0,0,0.95); height:50px; " data-bgcolor-hex="#000000" data-bgcolor-rgba="rgba(0,0,0,0.95)" data-navmarker="nav236999575marker" data-appearoffset="" data-bgopacity-two="50" data-menushadow="100" data-menushadow-css="" data-bgopacity="0.95" data-bgcolor-rgba-afterscroll="rgba(0,0,0,0.50)" data-menu-items-align="" data-menu="yes"><div class="t456__maincontainer " style="height:50px;"><div class="t456__leftwrapper" style="min-width:140px;width:140px;"> <div class="t456__logowrapper" style="display: block;"><a href="#rec237001235" target="_blank"><img class="t456__imglogo t456__imglogomobile" 
+src="https://static.tildacdn.com/tild6566-3038-4030-b132-333133626664/SDlogo.png" 
+imgfield="img" 
+style="max-width: 140px; width: 140px;"
+alt=""></a></div></div><nav 
+class="t456__rightwrapper t456__menualign_center" 
+style=""><ul role="list" class="t456__list t-menu__list"><li class="t456__list_item" 
+style="padding:0 15px 0 0;"><a class="t-menu__link-item" 
+href="#rec236999579" data-menu-submenu-hook="" data-menu-item-number="1">Приветствие</a></li><li class="t456__list_item" 
+style="padding:0 15px;"><a class="t-menu__link-item" 
+href="#rec236999582" data-menu-submenu-hook="" data-menu-item-number="2">Польза</a></li><li class="t456__list_item" 
+style="padding:0 15px;"><a class="t-menu__link-item" 
+href="#rec236999600" data-menu-submenu-hook="" data-menu-item-number="3">Программа</a></li><li class="t456__list_item" 
+style="padding:0 15px;"><a class="t-menu__link-item" 
+href="#rec236999615" data-menu-submenu-hook="" data-menu-item-number="4">Отзывы</a></li><li class="t456__list_item" 
+style="padding:0 15px;"><a class="t-menu__link-item" 
+href="#rec236999633" data-menu-submenu-hook="" data-menu-item-number="5">Вариант участия</a></li><li class="t456__list_item" 
+style="padding:0 15px;"><a class="t-menu__link-item" 
+href="#rec236999643" data-menu-submenu-hook="" data-menu-item-number="6">Контакты</a></li><li class="t456__list_item" 
+style="padding:0 0 0 15px;"><a class="t-menu__link-item" 
+href="#rec236999610" data-menu-submenu-hook="" data-menu-item-number="7">Партнёры</a></li></ul></nav></div></div><style>@media screen and (max-width: 980px) {
+#rec236999575 .t456__leftcontainer{
+padding: 20px;
+}
+}
+@media screen and (max-width: 980px) {
+#rec236999575 .t456__imglogo{
+padding: 20px 0;
+}
+}</style><script type="text/javascript">t_onReady(function () {
+t_onFuncLoad('t456_setListMagin', function () {
+t456_setListMagin('236999575', '1');
+});
+});
+t_onReady(function() {
+t_onFuncLoad('t_menu__highlightActiveLinks', function () {
+t_menu__highlightActiveLinks('.t456__list_item a');
+});
+});
+t_onReady(function () {
+t_onFuncLoad('t_menu__setBGcolor', function () {
+t_menu__setBGcolor('236999575', '.t456');
+window.addEventListener('resize', function () {
+t_menu__setBGcolor('236999575', '.t456');
+});
+});
+t_onFuncLoad('t_menu__interactFromKeyboard', function () {
+t_menu__interactFromKeyboard('236999575');
+});
+});</script><script type="text/javascript">t_onReady(function () {
+t_onFuncLoad('t_menu__createMobileMenu', function () {
+t_menu__createMobileMenu('236999575', '.t456');
+});
+});</script><style>#rec236999575 .t-menu__link-item{
+-webkit-transition: color 0.3s ease-in-out, opacity 0.3s ease-in-out;
+transition: color 0.3s ease-in-out, opacity 0.3s ease-in-out; 
+position: relative;
+}
+#rec236999575 .t-menu__link-item.t-active:not(.t978__menu-link){
+font-weight:600 !important; }
+#rec236999575 .t-menu__link-item.t-active::after {
+content: '';
+position: absolute;
+left: 0;
+-webkit-transition: all 0.3s ease;
+transition: all 0.3s ease;
+opacity: 1;
+width: 100%;
+height: 100%;
+bottom: -1px;
+border-bottom: 1px solid #18b7cd;
+-webkit-box-shadow: inset 0px -1px 0px 0px #18b7cd;
+-moz-box-shadow: inset 0px -1px 0px 0px #18b7cd;
+box-shadow: inset 0px -1px 0px 0px #18b7cd;
+}
+@supports (overflow:-webkit-marquee) and (justify-content:inherit)
+{
+#rec236999575 .t-menu__link-item,
+#rec236999575 .t-menu__link-item.t-active {
+opacity: 1 !important;
+}
+}</style><style> #rec236999575 a.t-menu__link-item { font-size: 18px; color: #ffffff; font-weight: 700; text-transform: uppercase; }</style><!--[if IE 8]><style>#rec236999575 .t456 {
+filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#D9000000', endColorstr='#D9000000');
+}</style><![endif]--><style>#rec236999575 .t456 {box-shadow: 0px 1px 3px rgba(0,0,0,1);}</style></div><div id="rec237001235" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-animationappear="off" data-record-type="205" ><!-- cover --><div class="t-cover" id="recorddiv237001235"bgimgfield="img"style="height:700px;background-image:url('https://thb.tildacdn.com/tild3130-3939-4566-b636-326564336635/-/resize/20x/123123123.png');"><div class="t-cover__carrier" id="coverCarry237001235"data-content-cover-id="237001235"data-content-cover-bg="https://static.tildacdn.com/tild3130-3939-4566-b636-326564336635/123123123.png"data-display-changed="true"data-content-cover-height="700px"data-content-cover-parallax="fixed"style="height:700px; background-position:right center;"itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild3130-3939-4566-b636-326564336635/123123123.png"></div><div class="t-cover__filter" style="height:700px;background-image: -moz-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,1));background-image: -webkit-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,1));background-image: -o-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,1));background-image: -ms-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,1));background-image: linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,1));filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#fe000000', endColorstr='#00000000');"></div><div class="t-container"><div class="t-width t-width_100" style="margin:0 auto;"><div class="t-cover__wrapper t-valign_middle" style="height:; position: relative;z-index:1;"><div class="t182"><div data-hook-content="covercontent"><div class="t182__wrapper"><h1 class="t182__title t-title t-title_xl" field="title"><div style="font-size:28px;line-height:24px;text-align:left;" data-customstyle="yes"><span style="font-size: 16px;">авторский курс Анатолия Баляева<br />и альянса "ВСЁ СВЯЗАНО"<br /></span><br /><br /><br /><br /><br /><span style="font-size: 52px;"><br /><strong>лекционный курс</strong><strong></strong><br /><br />ИНТЕГРАЛЬНАЯ СПИРАЛЬНАЯ ДИНАМИКА<br /></span><br /></div></h1><div class="t182__descr t-descr t-descr_lg" field="descr"><div style="font-size:52px;line-height:90px;text-align:center;" data-customstyle="yes"><span style="font-size: 28px;"><strong>для самостоятельного и группового изучения принципов эволюционного мышления<br />в своём темпе</strong><br /></span></div></div><div class="t182__buttons"><div class="t-btnwrapper t182__btnwrapper"><a href="#rec236999633" target="" class="t182__btn t-btn t-btn_md " style="color:#ffffff;border:3px solid #ff4500;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="button"
+><table role="presentation" style="width:100%; height:100%;"><tr><td data-field="buttontitle">Эволюционировать</td></tr></table></a></div></div></div></div></div></div></div></div></div><style> #rec237001235 .t182__title { padding-top: 0px; }</style></div><div id="rec236999579" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-record-type="4" ><!-- T121 --><div class="t121"><center><div class="t-video-lazyload t-width t-width_100" style="height:540px;" data-videolazy-type="youtube" data-videolazy-id="aEeyVhQ2-YE" data-blocklazy-id="236999579" data-videolazy-load="false" data-videolazy-height="540px"></div></center></div><script>t_onReady(function () {
+var rec = document.getElementById('rec236999579');
+if (!rec) return;
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999579');
+window.addEventListener('scroll', t_throttle(function() {
+t121_setHeight('236999579');
+}));
+});
+window.onload = function () {
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999579');
+});
+};
+window.addEventListener('resize', function () {
+var tableView = document.getElementById('allrecordstable');
+if (tableView) {
+var videoLazyLoad = rec.querySelector('.t-video-lazyload');
+if (!videoLazyLoad) return;
+videoLazyLoad.style.height = '540px';
+var videoLazyLoadIframe = videoLazyLoad.querySelector('iframe');
+if (!videoLazyLoadIframe) return;
+videoLazyLoadIframe.height = '540';
+} else {
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999579');
+});
+}
+});
+var wrapperBlock = rec.querySelector('.t121');
+if (wrapperBlock) {
+t_onFuncLoad('t121_setHeight', function () {
+wrapperBlock.addEventListener('displayChanged', function () {
+t121_setHeight('236999579');
+});
+});
+}
+});</script></div><div id="rec236999580" class="r t-rec t-rec_pt_165 t-rec_pb_180" style="padding-top:165px;padding-bottom:180px; " data-record-type="508" ><!-- t508 --><div class="t508"><div class="t-section__container t-container"><div class="t-col t-col_12"><div class="t-section__topwrapper t-align_center"><h3 class="t-section__title t-title t-title_xs" field="btitle">Кому и зачем:</h3> </div></div></div><ul role="list" class="t508__container t-container"><li class="t-col t-col_8 t-prefix_2 t-item t-list__item "
+><div class="t-cell t-valign_top"><svg role="presentation" class="t508__checkmark" style="width:55px; height:55px;" fill="#18b7cd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50.1 98.9c-26.7 0-48.5-21.8-48.5-48.5S23.4 1.9 50.1 1.9c8.9 0 17.5 2.4 25.1 7 .7.4.9 1.4.5 2.1-.4.7-1.4.9-2.1.5C66.5 7.2 58.4 5 50.1 5 25 4.9 4.6 25.3 4.6 50.4S25 95.9 50.1 95.9s45.5-20.4 45.5-45.5c0-3.2-.3-6.4-1-9.5-.2-.8.3-1.6 1.2-1.8.8-.2 1.6.3 1.8 1.2.7 3.3 1.1 6.7 1.1 10.1-.1 26.7-21.8 48.5-48.6 48.5z" /><path d="M50.1 63.9c-.4 0-.8-.2-1.1-.4L24.8 39.2c-.6-.6-.6-1.5 0-2.1.6-.6 1.5-.6 2.1 0l23.2 23.2 46.8-48c.6-.6 1.5-.6 2.1 0 .6.6.6 1.5 0 2.1l-47.8 49c-.3.3-.7.5-1.1.5z" /></svg></div><div class="t508__textwrapper t-cell t-valign_top" style=""><div class="t-name t-name_md t508__bottommargin" field="li_title__1476889079427">Психологам и коучам</div><div class="t508__descr t-descr t-descr_sm" field="li_descr__1476889079427"><ul> <li> получите понимание нового подхода, который обогащает и становится фишкой в работе с клиентами; </li> <li> сэкономите самый ценный ресурс— время, достигая максимально возможный результат; </li> <li> построите маршрут эволюционного пути развития себя и клиентов; </li> <li> увеличите средний чек через применение новых знаний, методов и компетенции</li> </ul></div></div></li><li class="t-col t-col_8 t-prefix_2 t-item t-list__item "
+><div class="t-cell t-valign_top"><svg role="presentation" class="t508__checkmark" style="width:55px; height:55px;" fill="#18b7cd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50.1 98.9c-26.7 0-48.5-21.8-48.5-48.5S23.4 1.9 50.1 1.9c8.9 0 17.5 2.4 25.1 7 .7.4.9 1.4.5 2.1-.4.7-1.4.9-2.1.5C66.5 7.2 58.4 5 50.1 5 25 4.9 4.6 25.3 4.6 50.4S25 95.9 50.1 95.9s45.5-20.4 45.5-45.5c0-3.2-.3-6.4-1-9.5-.2-.8.3-1.6 1.2-1.8.8-.2 1.6.3 1.8 1.2.7 3.3 1.1 6.7 1.1 10.1-.1 26.7-21.8 48.5-48.6 48.5z" /><path d="M50.1 63.9c-.4 0-.8-.2-1.1-.4L24.8 39.2c-.6-.6-.6-1.5 0-2.1.6-.6 1.5-.6 2.1 0l23.2 23.2 46.8-48c.6-.6 1.5-.6 2.1 0 .6.6.6 1.5 0 2.1l-47.8 49c-.3.3-.7.5-1.1.5z" /></svg></div><div class="t508__textwrapper t-cell t-valign_top" style=""><div class="t-name t-name_md t508__bottommargin" field="li_title__1476889075209">HR-менеджерам</div><div class="t508__descr t-descr t-descr_sm" field="li_descr__1476889075209"><ul> <li>узнаете о новом подходе в оценке и развитии персонала по ценностям; </li> <li> узнаете способы эффективного управления и мотивации персонала; </li> <li> освоете новое видение зон развития каждого участника команды; </li> <li> расширите масштаб компетенций для развития и оздоровления корпоративной культуры; </li> <li>повысите уверенность и аргументы в коммуникации с руководством компани. </li></ul></div></div></li><li class="t-col t-col_8 t-prefix_2 t-item t-list__item "
+><div class="t-cell t-valign_top"><svg role="presentation" class="t508__checkmark" style="width:55px; height:55px;" fill="#18b7cd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50.1 98.9c-26.7 0-48.5-21.8-48.5-48.5S23.4 1.9 50.1 1.9c8.9 0 17.5 2.4 25.1 7 .7.4.9 1.4.5 2.1-.4.7-1.4.9-2.1.5C66.5 7.2 58.4 5 50.1 5 25 4.9 4.6 25.3 4.6 50.4S25 95.9 50.1 95.9s45.5-20.4 45.5-45.5c0-3.2-.3-6.4-1-9.5-.2-.8.3-1.6 1.2-1.8.8-.2 1.6.3 1.8 1.2.7 3.3 1.1 6.7 1.1 10.1-.1 26.7-21.8 48.5-48.6 48.5z" /><path d="M50.1 63.9c-.4 0-.8-.2-1.1-.4L24.8 39.2c-.6-.6-.6-1.5 0-2.1.6-.6 1.5-.6 2.1 0l23.2 23.2 46.8-48c.6-.6 1.5-.6 2.1 0 .6.6.6 1.5 0 2.1l-47.8 49c-.3.3-.7.5-1.1.5z" /></svg></div><div class="t508__textwrapper t-cell t-valign_top" style=""><div class="t-name t-name_md t508__bottommargin" field="li_title__1476889049104">Руководителям или предпринимателям</div><div class="t508__descr t-descr t-descr_sm" field="li_descr__1476889049104"><ul> <li>овладеете принципами эволюционного управления командой и компанией; </li> <li> осознаете особенности и ценность каждого сотрудника, формируя команду; </li> <li> освоете навык самостоятельного управления своими состояниями</li> </ul></div></div></li><li class="t-col t-col_8 t-prefix_2 t-item t-list__item "
+><div class="t-cell t-valign_top"><svg role="presentation" class="t508__checkmark" style="width:55px; height:55px;" fill="#18b7cd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50.1 98.9c-26.7 0-48.5-21.8-48.5-48.5S23.4 1.9 50.1 1.9c8.9 0 17.5 2.4 25.1 7 .7.4.9 1.4.5 2.1-.4.7-1.4.9-2.1.5C66.5 7.2 58.4 5 50.1 5 25 4.9 4.6 25.3 4.6 50.4S25 95.9 50.1 95.9s45.5-20.4 45.5-45.5c0-3.2-.3-6.4-1-9.5-.2-.8.3-1.6 1.2-1.8.8-.2 1.6.3 1.8 1.2.7 3.3 1.1 6.7 1.1 10.1-.1 26.7-21.8 48.5-48.6 48.5z" /><path d="M50.1 63.9c-.4 0-.8-.2-1.1-.4L24.8 39.2c-.6-.6-.6-1.5 0-2.1.6-.6 1.5-.6 2.1 0l23.2 23.2 46.8-48c.6-.6 1.5-.6 2.1 0 .6.6.6 1.5 0 2.1l-47.8 49c-.3.3-.7.5-1.1.5z" /></svg></div><div class="t508__textwrapper t-cell t-valign_top" style=""><div class="t-name t-name_md t508__bottommargin" field="li_title__1588520795129">Маркетологам</div><div class="t508__descr t-descr t-descr_sm" field="li_descr__1588520795129"><ul> <li>поймёте как мыслят люди на разных стадиях развития; </li> <li> осознаете глубинные мотивации разной целевой аудитории; </li> <li> научитесь создавать цепляющий контент;</li><li>увеличите конверсии путём ценностного позиционирования</li></ul></div></div></li></ul></div></div><div id="rec238769780" class="r t-rec" style=" " data-animationappear="off" data-record-type="796" ><!-- T796 --><div class="t796"><div class="t796__shape-border t796__shape-border_top"><svg role="presentation" class="t796__svg" style="height:8vw;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" preserveAspectRatio="none"><path d="M1280 200H0V0l1280 195.5v4.5z"/></svg></div></div><script>t_onReady(function () {
+t_onFuncLoad('t796_init', function () {
+t796_init('238769780');
+});
+});</script></div><div id="rec236999581" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-animationappear="off" data-record-type="506" ><!-- T506 --><!-- cover --><div class="t-cover" id="recorddiv236999581"bgimgfield="img"style="height:80vh;background-image:url('https://thb.tildacdn.com/tild6232-3839-4966-b066-373862363864/-/resize/20x/na_5a297ad3e7d43.jpg');"><div class="t-cover__carrier" id="coverCarry236999581"data-content-cover-id="236999581"data-content-cover-bg="https://static.tildacdn.com/tild6232-3839-4966-b066-373862363864/na_5a297ad3e7d43.jpg"data-display-changed="true"data-content-cover-height="80vh"data-content-cover-parallax="fixed"style="height:80vh; "itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild6232-3839-4966-b066-373862363864/na_5a297ad3e7d43.jpg"></div><div class="t-cover__filter" style="height:80vh;background-image: -moz-linear-gradient(top, rgba(0,0,0,0.30), rgba(0,0,0,0.70));background-image: -webkit-linear-gradient(top, rgba(0,0,0,0.30), rgba(0,0,0,0.70));background-image: -o-linear-gradient(top, rgba(0,0,0,0.30), rgba(0,0,0,0.70));background-image: -ms-linear-gradient(top, rgba(0,0,0,0.30), rgba(0,0,0,0.70));background-image: linear-gradient(top, rgba(0,0,0,0.30), rgba(0,0,0,0.70));filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#b2000000', endColorstr='#4c000000');"></div><div class="t506"><div class="t-container"> <div class="t-cover__wrapper t-valign_middle" style="height:80vh;"> <div class="t506__wrapper" data-hook-content="covercontent"><div class="t506__blockswrapper"> <div class="t506__col t-col t-col_4 t-item"><div class="t506__title t-title t-title_xl" style="" field="title">10</div><div class="t506__line" style="background-color: #18b7cd; height: 1px; opacity:1;"></div><div class="t506__text t-descr t-descr_sm" style="font-size:20px;" field="descr"><strong>модулей<br /></strong><br /></div></div><div class="t506__col t-col t-col_4 t-item"><div class="t506__title t-title t-title_xl" style="" field="title2">8</div><div class="t506__line" style="background-color: #18b7cd; height: 1px; opacity:1;"></div><div class="t506__text t-descr t-descr_sm" style="font-size:20px;" field="descr2"><b><strong data-redactor-tag="strong">способов обновить свою жизнь</strong></b><br /><br /><br /></div></div><div class="t506__col t-col t-col_4 t-item"><div class="t506__title t-title t-title_xl" style="" field="title3">36</div><div class="t506__line" style="background-color: #18b7cd; height: 1px; opacity:1;"></div><div class="t506__text t-descr t-descr_sm" style="font-size:20px;" field="descr3"><strong>практических<br />упражнений</strong><br /><br /></div></div></div> </div> </div></div></div></div><script>t_onReady(function () {
+if (typeof jQuery !== 'undefined') {
+$('.t506').bind('displayChanged', function () {
+var rec = $('#rec236999581');
+rec.find('div[data-hook-content]').css('height', 'auto');
+var coverHeight = rec.find('.t-cover').height();
+var contentHeight = rec.find('div[data-hook-content]').outerHeight();
+if (contentHeight > 300 && coverHeight < contentHeight) {
+contentHeight = contentHeight + 120;
+if (contentHeight > 1000) {
+contentHeight += 100;
+}
+rec.find('.t-cover').height(contentHeight);
+rec.find('.t-cover__filter').height(contentHeight);
+rec.find('.t-cover__carrier').height(contentHeight);
+rec.find('.t-cover__wrapper').height(contentHeight);
+if (window.isMobile == false) {
+setTimeout(function () {
+var videoDiv = rec.find('.t-cover__carrier');
+if (videoDiv.find('iframe').length > 0) {
+setWidthHeightYoutubeVideo(videoDiv, contentHeight + 'px');
+}
+}, 2000);
+}
+}
+});
+} else {
+var rec = document.querySelector('#rec236999581');
+if (!rec) return;
+var wrapper = rec.querySelector('.t506');
+if (wrapper) {
+wrapper.addEventListener('displayChanged', function () {
+var rec = document.querySelector('#rec236999581');
+rec.querySelector('div[data-hook-content]').style.height = 'auto';
+var coverHeight = rec.querySelector('.t-cover').offsetHeight;
+var contentHeight = rec.querySelector('div[data-hook-content]').offsetHeight;
+if (contentHeight > 300 && coverHeight < contentHeight) {
+contentHeight = contentHeight + 120;
+if (contentHeight > 1000) {
+contentHeight += 100;
+}
+rec.querySelector('.t-cover').style.height = contentHeight;
+rec.querySelector('.t-cover__filter').style.height = contentHeight;
+rec.querySelector('.t-cover__carrier').style.height = contentHeight;
+rec.querySelector('.t-cover__wrapper').style.height = contentHeight;
+if (window.isMobile == false) {
+t_onFuncload('setWidthHeightYoutubeVideo', function () {
+var videoDiv = rec.querySelector('.t-cover__carrier');
+if (videoDiv.querySelector('iframe')) {
+setWidthHeightYoutubeVideo(videoDiv, contentHeight + 'px');
+}
+}, 2000);
+}
+}
+});
+}
+}
+});</script></div><div id="rec238750869" class="r t-rec" style=" " data-animationappear="off" data-record-type="796" ><!-- T796 --><div class="t796" data-shape-rec-ids="236999581"><div class="t796__shape-border t796__shape-border_bottom-flip"><svg role="presentation" class="t796__svg" style="height:8vw;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" preserveAspectRatio="none"><path d="M1280 200H0V0l1280 195.5v4.5z"/></svg></div></div><script>t_onReady(function () {
+t_onFuncLoad('t796_init', function () {
+t796_init('238750869');
+});
+});</script></div><div id="rec238752047" class="r t-rec" style=" " data-animationappear="off" data-record-type="796" ><!-- T796 --><div class="t796" data-shape-rec-ids="236999581"><div class="t796__shape-border t796__shape-border_bottom"><svg role="presentation" class="t796__svg" style="height:8vw;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" preserveAspectRatio="none"><path d="M640 195.5L0 0v200h1280V0"/></svg></div></div><script>t_onReady(function () {
+t_onFuncLoad('t796_init', function () {
+t796_init('238752047');
+});
+});</script></div><div id="rec300781155" class="r t-rec t-rec_pt_120 t-rec_pb_135" style="padding-top:120px;padding-bottom:135px;background-color:#eeeeee; " data-record-type="905" data-bg-color="#eeeeee"><!-- t905 --><div class="t905"><div class="t-section__container t-container"><div class="t-col t-col_12"><div class="t-section__topwrapper t-align_center"><div class="t-section__title t-title t-title_xs" field="btitle">Что это даст</div> </div></div></div><div class="t-container t-align_center"><div class="t-col t-col_12"><ul role="list" class="t905__wrapper"><li class="t905__card t-align_left t-item"><div class="t905__content"><div class="t905__content_wrapper"><div class="t905__title t-name t-name_xl" field="li_title__1568368467964">Я узнаю</div><div class="t905__descr t-descr t-descr_xs" field="li_descr__1568368467964">эволюционную модель развития человека, компании, государства, человечества</div></div></div><div class="t905__image_wrapper"><div class="t905__image t-bgimg" data-original="https://static.tildacdn.com/lib/unsplash/0ff5661d-1e5d-d37f-3712-06cafffa8751/photo.jpg" 
+bgimgfield="li_img__1568368467964" 
+style="background-image:url('https://static.tildacdn.com/lib/unsplash/0ff5661d-1e5d-d37f-3712-06cafffa8751/-/resizeb/20x/photo.jpg');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/lib/unsplash/0ff5661d-1e5d-d37f-3712-06cafffa8751/photo.jpg"></div></div></li><li class="t905__card t-align_left t-item"><div class="t905__content"><div class="t905__content_wrapper"><div class="t905__title t-name t-name_xl" field="li_title__1617716346037">Я пойму</div><div class="t905__descr t-descr t-descr_xs" field="li_descr__1617716346037">почему люди с лёгкостью и радостью делают одно и<br />игнорируют другие</div></div></div><div class="t905__image_wrapper"><div class="t905__image t-bgimg" data-original="https://static.tildacdn.com/lib/unsplash/7154acf0-3ee5-ff4d-eb3e-25db1c21e465/photo.jpg" 
+bgimgfield="li_img__1617716346037" 
+style="background-image:url('https://static.tildacdn.com/lib/unsplash/7154acf0-3ee5-ff4d-eb3e-25db1c21e465/-/resizeb/20x/photo.jpg');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/lib/unsplash/7154acf0-3ee5-ff4d-eb3e-25db1c21e465/photo.jpg"></div></div></li><li class="t905__card t-align_left t-item"><div class="t905__content"><div class="t905__content_wrapper"><div class="t905__title t-name t-name_xl" field="li_title__1568369365588">Я приобрету</div><div class="t905__descr t-descr t-descr_xs" field="li_descr__1568369365588">понимание, как глубоко мотивировать людей на ценностном уровне</div></div></div><div class="t905__image_wrapper"><div class="t905__image t-bgimg" data-original="https://static.tildacdn.com/lib/unsplash/ff62983e-4a01-071a-ab82-879311e74e4d/photo.jpg" 
+bgimgfield="li_img__1568369365588" 
+style="background-image:url('https://static.tildacdn.com/lib/unsplash/ff62983e-4a01-071a-ab82-879311e74e4d/-/resizeb/20x/photo.jpg');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/lib/unsplash/ff62983e-4a01-071a-ab82-879311e74e4d/photo.jpg"></div></div></li><li class="t905__card t-align_left t-item"><div class="t905__content"><div class="t905__content_wrapper"><div class="t905__title t-name t-name_xl" field="li_title__1568368471113">Я увижу</div><div class="t905__descr t-descr t-descr_xs" field="li_descr__1568368471113">путь своего развития и узнаю, что такое Бирюзовая организация</div></div></div><div class="t905__image_wrapper"><div class="t905__image t-bgimg" data-original="https://static.tildacdn.com/lib/unsplash/9377446c-5ed4-3d60-ddee-4f03ecaa0b3c/photo.jpg" 
+bgimgfield="li_img__1568368471113" 
+style="background-image:url('https://static.tildacdn.com/lib/unsplash/9377446c-5ed4-3d60-ddee-4f03ecaa0b3c/-/resizeb/20x/photo.jpg');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/lib/unsplash/9377446c-5ed4-3d60-ddee-4f03ecaa0b3c/photo.jpg"></div></div></li></ul></div></div></div><script>t_onReady(function () {
+t_onFuncLoad('t905_init', function () {
+t905_init('300781155');
+});
+});</script><style> #rec300781155 .t905__title { font-size: 20px; }</style></div><div id="rec300810945" class="r t-rec t-rec_pt_75 t-rec_pb_75" style="padding-top:75px;padding-bottom:75px; " data-record-type="23" ><!-- T006 --><div class="t006"><div class="t-container"><div class="t-row"><div class="t-col t-col_11 t-prefix_1"><div class="t006__line_top"><div class="t006__uptitle t-uptitle t-uptitle_md" field="title">В РЕЗУЛЬТАТЕ</div></div></div></div><div class="t-row"><div class="t-col t-col_11 t-prefix_1"><div class=""><div class="t006__text-impact t-text-impact t-text-impact_md" field="text"><div style="font-size:30px;text-align:left;" data-customstyle="yes">1. Понимание принципов эволюционного мышления<br />2. Сертификат участия<br />3. При покупке полного курса с сертификацией будет учтена стоимость этого курса</div></div></div></div></div><div class="t-row"><div class="t-col t-col_11 t-prefix_1"><div class="t006__line_bottom"></div></div></div></div></div><style>#rec300810945 .t006__line_top::after,
+#rec300810945 .t006__uptitle {
+background-color: #024d94;
+}
+#rec300810945 .t006__line_bottom {
+border-top: 1px solid #024d94;
+}</style></div><div id="rec300814813" class="r t-rec t-rec_pt_45 t-rec_pb_45" style="padding-top:45px;padding-bottom:45px; " data-record-type="139" ><!-- T013 --><div class="t013"><div class="t-container"><div class="t-col t-col_8 t-prefix_2"><div class="t013__text t-text t-text_md" field="text"><div style="line-height:28px;" data-customstyle="yes"><em><strong data-redactor-tag="strong">«Конечная цель — не только быть преуспевающим или любимым, но стать наиболее точным выражением самого себя, жить в своем настоящем виде, уважать данный нам от рождения дар и призвание, служить человечеству и миру. <br /><br />В Бирюзовой парадигме жизнь рассматривается как путь личного и коллективного раскрытия навстречу собственной истинной природе»</strong></em></div></div></div><div class="t-col t-col_2 t013__centeredsection"><img class="t013__img t-img" 
+src="https://thb.tildacdn.com/tild3966-3862-4863-a562-613032633764/-/empty/fred-e1479400772491-.jpg" data-original="https://static.tildacdn.com/tild3966-3862-4863-a562-613032633764/fred-e1479400772491-.jpg" 
+imgfield="img" data-tu-max-width="320" data-tu-max-height="320" data-tu-cover="c"
+alt=""><br><div class="t013__autor-title t-descr" field="imgtitle">Фредерик Лалу</div><div class="t013__autor-descr t-descr" field="imgdescr"><strong>Автор книги "Открывая организации будущего"</strong></div></div></div></div></div><div id="rec238771195" class="r t-rec" style=" " data-animationappear="off" data-record-type="796" ><!-- T796 --><div class="t796"><div class="t796__shape-border t796__shape-border_top"><svg role="presentation" class="t796__svg" style="height:8vw;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" preserveAspectRatio="none"><path d="M640 195.5L0 0v200h1280V0"/></svg></div></div><script>t_onReady(function () {
+t_onFuncLoad('t796_init', function () {
+t796_init('238771195');
+});
+});</script></div><div id="rec236999585" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-animationappear="off" data-record-type="205" ><!-- cover --><div class="t-cover" id="recorddiv236999585"bgimgfield="img"style="height:100vh;background-image:url('https://thb.tildacdn.com/tild3730-6131-4661-a366-363062356134/-/resize/20x/Pill-choice.jpg');"><div class="t-cover__carrier" id="coverCarry236999585"data-content-cover-id="236999585"data-content-cover-bg="https://static.tildacdn.com/tild3730-6131-4661-a366-363062356134/Pill-choice.jpg"data-display-changed="true"data-content-cover-height="100vh"data-content-cover-parallax="fixed"style="height:100vh; "itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild3730-6131-4661-a366-363062356134/Pill-choice.jpg"></div><div class="t-cover__filter" style="height:100vh;background-image: -moz-linear-gradient(top, rgba(0,0,0,0.70), rgba(0,0,0,0.70));background-image: -webkit-linear-gradient(top, rgba(0,0,0,0.70), rgba(0,0,0,0.70));background-image: -o-linear-gradient(top, rgba(0,0,0,0.70), rgba(0,0,0,0.70));background-image: -ms-linear-gradient(top, rgba(0,0,0,0.70), rgba(0,0,0,0.70));background-image: linear-gradient(top, rgba(0,0,0,0.70), rgba(0,0,0,0.70));filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#4c000000', endColorstr='#4c000000');"></div><div class="t-container"><div class="t-width t-width_12" style="margin:0 auto;"><div class="t-cover__wrapper t-valign_middle" style="height:100vh; position: relative;z-index:1;"><div class="t182"><div data-hook-content="covercontent"><div class="t182__wrapper"><div class="t182__descr t-descr t-descr_lg" field="descr"><div style="font-size:28px;" data-customstyle="yes"></div></div><div class="t182__buttons"><div class="t-btnwrapper t182__btnwrapper"><a href="#rec236999633" target="" class="t182__btn t-btn t-btn_md " style="color:#ffffff;border:3px solid #ff4500;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="button"
+><table role="presentation" style="width:100%; height:100%;"><tr><td data-field="buttontitle">ХОЧУ ЭВОЛЮЦИОНИРОВАТЬ</td></tr></table></a></div><div class="t-btnwrapper t182__btnwrapper"><a href="" target="" class="t182__btn t-btn t-btn_md js-click-stat" data-tilda-event-name="/tilda/click/rec236999585/button2" style="color:#ffffff;border:3px solid #18b7cd;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="button2"
+><table role="presentation" style="width:100%; height:100%;"><tr><td data-field="buttontitle2">назад в матрицу</td></tr></table></a></div></div></div></div></div></div></div></div></div></div><div id="rec238771486" class="r t-rec" style=" " data-animationappear="off" data-record-type="796" ><!-- T796 --><div class="t796"><div class="t796__shape-border t796__shape-border_bottom" data-fill-color="#000000"><svg role="presentation" class="t796__svg" style="height:8vw;fill:#000000;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" preserveAspectRatio="none"><path d="M640 195.5L0 0v200h1280V0"/></svg></div></div><script>t_onReady(function () {
+t_onFuncLoad('t796_init', function () {
+t796_init('238771486');
+});
+});</script></div><div id="rec236999589" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-record-type="542" ><!-- T542 --><!-- cover --><div class="t-cover" id="recorddiv236999589"bgimgfield="img"style="height:120vh;background-image:url('https://thb.tildacdn.com/tild6364-3465-4530-b632-363837613264/-/resize/20x/333.png');"><div class="t-cover__carrier" id="coverCarry236999589"data-content-cover-id="236999589"data-content-cover-bg="https://static.tildacdn.com/tild6364-3465-4530-b632-363837613264/333.png"data-display-changed="true"data-content-cover-height="120vh"data-content-cover-parallax=""style="height:120vh;background-attachment:scroll; "itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild6364-3465-4530-b632-363837613264/333.png"></div><div class="t-cover__filter" style="height:120vh;background-image: -moz-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));background-image: -webkit-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));background-image: -o-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));background-image: -ms-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));background-image: linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#fe000000', endColorstr='#fe000000');"></div><div class="t542" ><div class="t-container"><div class="t-cover__wrapper t-valign_middle" style="height:120vh;"><div class="t-col t-col_6 t-prefix_6 t-align_left"><div data-hook-content="covercontent"><div
+class="t542__wrapper t542__wrapper_desktop t-align_left"><div class="t542__title t-heading t-heading_lg t542__bottommargin_sm " field="title">Анатолий Баляев</div><div class="t542__descr t-descr t-descr_sm t542__bottommargin_lg " field="descr"><div style="color:#18b7cd;" data-customstyle="yes">Соавтор программы и ведущий курса</div></div><div class="t542__text t-text t-text_sm " field="text"><div style="color:#ffffff;" data-customstyle="yes">Бизнес-тренер и консультант в области усиления конструктивных форм корпоративной культуры и современных подходов к лидерству<br /><br />Сертифицированный специалист по «Spiral Dynamics Integral»<br /><br />Со-основатель Центра становления человечности <br /><br />Создатель ресурса о вертикальном развитии spiraldynamics.ru<br /><br />Создатель сообщества исследователей и практиков интегрального подхода и вертикального развития<br /><br />Научный редактор книг о спиральной динамике <br /><br />Эксперт федеральной инициативы «Живые города»<br /><br />Подробнее на <a href="http://balyaev.ru/" style="background-color: rgba(0, 0, 0, 0.05);">balyaev.ru</a><br /></div></div></div></div></div></div></div></div></div><div class="t542_mobile" ><div class="t-container"><div class="t-col t-col_12"><div class="t542__wrapper t-align_left"><div class="t542__title t-heading t-heading_lg t542__bottommargin_sm" field="title">Анатолий Баляев</div><div class="t542__descr t-descr t-descr_sm t542__bottommargin_lg" field="descr"><div style="color:#18b7cd;" data-customstyle="yes">Соавтор программы и ведущий курса</div></div><div class="t542__text t-text t-text_sm" field="text"><div style="color:#ffffff;" data-customstyle="yes">Бизнес-тренер и консультант в области усиления конструктивных форм корпоративной культуры и современных подходов к лидерству<br /><br />Сертифицированный специалист по «Spiral Dynamics Integral»<br /><br />Со-основатель Центра становления человечности <br /><br />Создатель ресурса о вертикальном развитии spiraldynamics.ru<br /><br />Создатель сообщества исследователей и практиков интегрального подхода и вертикального развития<br /><br />Научный редактор книг о спиральной динамике <br /><br />Эксперт федеральной инициативы «Живые города»<br /><br />Подробнее на <a href="http://balyaev.ru/" style="background-color: rgba(0, 0, 0, 0.05);">balyaev.ru</a><br /></div></div></div></div></div></div><style> #rec236999589 .t542__descr { font-size: 20px; max-width: 700; } #rec236999589 .t542__text { font-size: 20px; }</style><script>t_onReady(function () {
+t_onFuncLoad('t542_init', function () {
+t542_init('#rec236999589'); 
+});
+});</script><style>@media screen and (max-width: 960px) { 
+#rec236999589 .t-cover, 
+#rec236999589 .t-cover__carrier, 
+#rec236999589 .t-cover__filter {
+height: 500px !important;
+}
+}
+@media screen and (max-width: 640px) { 
+#rec236999589 .t-cover, 
+#rec236999589 .t-cover__carrier, 
+#rec236999589 .t-cover__filter {
+height: 360px !important;
+}
+}
+@media screen and (max-width: 480px) { 
+#rec236999589 .t-cover, 
+#rec236999589 .t-cover__carrier, 
+#rec236999589 .t-cover__filter {
+height: 240px !important;
+}
+} </style></div><div id="rec238781644" class="r t-rec" style=" " data-animationappear="off" data-record-type="796" ><!-- T796 --><div class="t796"><div class="t796__shape-border t796__shape-border_bottom"><svg role="presentation" class="t796__svg" style="height:8vw;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" preserveAspectRatio="none"><path d="M640 195.5L0 0v200h1280V0"/></svg></div></div><script>t_onReady(function () {
+t_onFuncLoad('t796_init', function () {
+t796_init('238781644');
+});
+});</script></div><div id="rec236999590" class="r t-rec t-rec_pt_75 t-rec_pb_75" style="padding-top:75px;padding-bottom:75px; " data-record-type="30" ><!-- T015 --><div class="t015"><div class="t-container t-align_center"><div class="t-col t-col_10 t-prefix_1"><div class="t015__title t-title t-title_lg" field="title"><div style="font-size:42px;" data-customstyle="yes">Сертификация Анатолия у Дона Бека</div></div> </div></div></div><style> #rec236999590 .t015__uptitle { text-transform: uppercase; }</style></div><div id="rec236999591" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-animationappear="off" data-record-type="604" ><!-- t604 --><div class="t604"><div class="t-slds" style="visibility: hidden;"><div class="t-container t-slds__main"><ul class="t-slds__arrow_container t-slds__nocycle"><li class="t-slds__arrow_wrapper t-slds__arrow_wrapper-left" data-slide-direction="left"><button 
+type="button" 
+class="t-slds__arrow t-slds__arrow-left " 
+aria-controls="carousel_236999591" 
+aria-disabled="false" 
+aria-label="Предыдущий слайд"
+><div class="t-slds__arrow_body t-slds__arrow_body-left" style="width: 17px;"><svg role="presentation" focusable="false" style="display: block" viewBox="0 0 17.3 33" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><polyline
+fill="none" 
+stroke="#222"
+stroke-linejoin="butt" 
+stroke-linecap="butt"
+stroke-width="1" 
+points="0.5,0.5 16.5,16.5 0.5,32.5" 
+/></svg></div></button></li><li class="t-slds__arrow_wrapper t-slds__arrow_wrapper-right" data-slide-direction="right"><button 
+type="button" 
+class="t-slds__arrow t-slds__arrow-right " 
+aria-controls="carousel_236999591" 
+aria-disabled="false" 
+aria-label="Следующий слайд"
+><div class="t-slds__arrow_body t-slds__arrow_body-right" style="width: 17px;"><svg role="presentation" focusable="false" style="display: block" viewBox="0 0 17.3 33" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><polyline
+fill="none" 
+stroke="#222"
+stroke-linejoin="butt" 
+stroke-linecap="butt"
+stroke-width="1" 
+points="0.5,0.5 16.5,16.5 0.5,32.5" 
+/></svg></div></button></li> </ul><div class="t-slds__container t-width t-width_10 t-margin_auto"><div class="t-slds__items-wrapper t-slds__nocycle t-slds_animated-fast t-slds__witharrows" 
+id="carousel_236999591" data-slider-transition="300" data-slider-with-cycle="false" data-slider-correct-height="false" data-auto-correct-mobile-width="false"
+aria-roledescription="carousel" 
+aria-live="off"
+><div class="t-slds__item t-slds__item_active" data-slide-index="1" 
+role="group" 
+aria-roledescription="slide" 
+aria-hidden="false" 
+aria-label="1 из 2"
+><div class="t-width t-width_9 t-margin_auto" itemscope itemtype="http://schema.org/ImageObject"><div class="t-slds__wrapper t-align_center"><meta itemprop="image" content="https://static.tildacdn.com/tild3738-3036-4264-a232-343435333066/SD-2.jpg"><div class="t604__imgwrapper" bgimgfield="gi_img__0"><div class="t-slds__bgimg t-bgimg" data-original="https://static.tildacdn.com/tild3738-3036-4264-a232-343435333066/SD-2.jpg"
+style="background-image: url('https://thb.tildacdn.com/tild3738-3036-4264-a232-343435333066/-/resizeb/20x/SD-2.jpg');"
+></div><div class="t604__separator" data-slider-image-width="960" data-slider-image-height="560"></div></div></div></div></div><div class="t-slds__item" data-slide-index="2" 
+role="group" 
+aria-roledescription="slide" 
+aria-hidden="false" 
+aria-label="2 из 2"
+><div class="t-width t-width_9 t-margin_auto" itemscope itemtype="http://schema.org/ImageObject"><div class="t-slds__wrapper t-align_center"><meta itemprop="image" content="https://static.tildacdn.com/tild3331-3238-4963-b037-376230303566/SD-1.jpg"><div class="t604__imgwrapper" bgimgfield="gi_img__1"><div class="t-slds__bgimg t-bgimg" data-original="https://static.tildacdn.com/tild3331-3238-4963-b037-376230303566/SD-1.jpg"
+style="background-image: url('https://thb.tildacdn.com/tild3331-3238-4963-b037-376230303566/-/resizeb/20x/SD-1.jpg');"
+></div><div class="t604__separator" data-slider-image-width="960" data-slider-image-height="560"></div></div></div></div></div></div><ul class="t-slds__bullet_wrapper"><li class="t-slds__bullet t-slds__bullet_active" data-slide-bullet-for="1"><button 
+type="button" 
+class="t-slds__bullet_body" 
+aria-label="Перейти к слайду 1" 
+aria-current="true" 
+style=""></button></li><li class="t-slds__bullet " data-slide-bullet-for="2"><button 
+type="button" 
+class="t-slds__bullet_body" 
+aria-label="Перейти к слайду 2" 
+style=""></button></li></ul></div><div class="t-slds__caption__container"></div></div></div></div><script>t_onReady(function() {
+t_onFuncLoad('t_sldsInit', function() {
+t_sldsInit('236999591');
+});
+t_onFuncLoad('t604_init', function () {
+t604_init('236999591');
+});
+t_onFuncLoad('t_slds_UpdateSliderHeight', function () {
+t_slds_UpdateSliderHeight('236999591');
+});
+t_onFuncLoad('t604__UpdateSliderArrowsHeight', function () {
+t604__UpdateSliderArrowsHeight('236999591');
+});
+});</script><style>#rec236999591 .t-slds__bullet_active .t-slds__bullet_body {
+background-color: #222 !important;
+}
+#rec236999591 .t-slds__bullet:hover .t-slds__bullet_body {
+background-color: #222 !important;
+}</style></div><div id="rec236999592" class="r t-rec t-rec_pt_150 t-rec_pb_60" style="padding-top:150px;padding-bottom:60px; " data-record-type="30" ><!-- T015 --><div class="t015"><div class="t-container t-align_center"><div class="t-col t-col_10 t-prefix_1"><div class="t015__title t-title t-title_lg" field="title"><div style="font-size:42px;" data-customstyle="yes"> Forbes and Balyaev</div></div> </div></div></div><style> #rec236999592 .t015__uptitle { text-transform: uppercase; }</style></div><div id="rec236999593" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-record-type="4" ><!-- T121 --><div class="t121"><center><div class="t-video-lazyload t-width t-width_10" style="height:540px;" data-videolazy-type="youtube" data-videolazy-id="alMc3bFGis4" data-blocklazy-id="236999593" data-videolazy-load="false" data-videolazy-height="540px"></div></center></div><script>t_onReady(function () {
+var rec = document.getElementById('rec236999593');
+if (!rec) return;
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999593');
+window.addEventListener('scroll', t_throttle(function() {
+t121_setHeight('236999593');
+}));
+});
+window.onload = function () {
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999593');
+});
+};
+window.addEventListener('resize', function () {
+var tableView = document.getElementById('allrecordstable');
+if (tableView) {
+var videoLazyLoad = rec.querySelector('.t-video-lazyload');
+if (!videoLazyLoad) return;
+videoLazyLoad.style.height = '540px';
+var videoLazyLoadIframe = videoLazyLoad.querySelector('iframe');
+if (!videoLazyLoadIframe) return;
+videoLazyLoadIframe.height = '540';
+} else {
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999593');
+});
+}
+});
+var wrapperBlock = rec.querySelector('.t121');
+if (wrapperBlock) {
+t_onFuncLoad('t121_setHeight', function () {
+wrapperBlock.addEventListener('displayChanged', function () {
+t121_setHeight('236999593');
+});
+});
+}
+});</script></div><div id="rec236999596" class="r t-rec t-rec_pt_150 t-rec_pb_150" style="padding-top:150px;padding-bottom:150px; " data-record-type="191" ><!-- T142 --><div class="t142"><div class="t-container_100"><div class="t142__wrapone"><div class="t142__wraptwo"><a class="t-btn t142__submit t-btn_md"
+href="#rec236999633" target="" 
+style="color:#000000;border:3px solid #ff7b00;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="button"
+><span class="t142__text">ПРИСОЕДИНИТЬСЯ К КУРСУ</span></a></div></div></div></div><script>t_onReady(function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999596');
+});
+});
+window.addEventListener('load', function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999596');
+});
+});</script></div><div id="rec236999599" class="r t-rec t-rec_pt_135 t-rec_pb_150" style="padding-top:135px;padding-bottom:150px; " data-record-type="509" ><!-- t509 --><div class="t509"><div class="t-section__container t-container"><div class="t-col t-col_12"><div class="t-section__topwrapper t-align_center"><div class="t-section__title t-title t-title_xs" field="btitle">Нашей системе ОНЛАЙН обучения - более 5 лет</div> </div></div></div><div class="t-card__container t-container"><div class="t509__colwrapper t-col t-col_12 "><div class="t-item"><div class="t509__col t-col t-col_6 t509__mobileimg" itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://thb.tildacdn.com/tild6261-3933-4038-a533-376331323665/-/resizeb/20x/1234134.JPG"><div class="t509__blockimg t-bgimg" data-original="https://static.tildacdn.com/tild6261-3933-4038-a533-376331323665/1234134.JPG" 
+bgimgfield="li_img__1550591192943" data-image-width="1000" data-image-height="560" 
+style="background-image:url('https://thb.tildacdn.com/tild6261-3933-4038-a533-376331323665/-/resizeb/20x/1234134.JPG');"
+></div></div><div class="t509__col t-col t-col_6 t509__leftcol"><div class="t509__textwrapper t-align_left" style=""><div class="t509__content t-valign_top"><div class="t509__box"><div class="t-card__descr t-descr t-descr_sm" field="li_descr__1550591192943" ><strong>Лекционный материал: </strong>записи видео трансляции с онлайн участием, и возможностью последующего просмотра встречи в записи<br /></div></div></div></div></div><div class="t509__col t-col t-col_6 t509__rightcol t509__desktopimg"><div class="t509__imgwrapper" style="max-width:1000px;" itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://thb.tildacdn.com/tild6261-3933-4038-a533-376331323665/-/resizeb/20x/1234134.JPG"><div class="t509__blockimg t-bgimg" data-original="https://static.tildacdn.com/tild6261-3933-4038-a533-376331323665/1234134.JPG" 
+bgimgfield="li_img__1550591192943" data-image-width="1000" data-image-height="560" 
+style="background-image:url('https://thb.tildacdn.com/tild6261-3933-4038-a533-376331323665/-/resizeb/20x/1234134.JPG');"
+></div></div></div></div><div class="t509__separator t-clear" style=""></div><div class="t-item"><div class="t509__col t-col t-col_6 t509__mobileimg" itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://thb.tildacdn.com/tild3635-3465-4262-b534-623735623864/-/resizeb/20x/yertutru.JPG"><div class="t509__blockimg t-bgimg" data-original="https://static.tildacdn.com/tild3635-3465-4262-b534-623735623864/yertutru.JPG" 
+bgimgfield="li_img__1550591327653" data-image-width="1000" data-image-height="560" 
+style="background-image:url('https://thb.tildacdn.com/tild3635-3465-4262-b534-623735623864/-/resizeb/20x/yertutru.JPG');"
+></div></div><div class="t509__col t-col t-col_6 t509__leftcol t509__desktopimg"><div class="t509__imgwrapper" style="max-width:1000px;" itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://thb.tildacdn.com/tild3635-3465-4262-b534-623735623864/-/resizeb/20x/yertutru.JPG"><div class="t509__blockimg t-bgimg" data-original="https://static.tildacdn.com/tild3635-3465-4262-b534-623735623864/yertutru.JPG" 
+bgimgfield="li_img__1550591327653" data-image-width="1000" data-image-height="560" 
+style="background-image:url('https://thb.tildacdn.com/tild3635-3465-4262-b534-623735623864/-/resizeb/20x/yertutru.JPG');"
+></div></div></div><div class="t509__col t-col t-col_6 t509__rightcol"><div class="t509__textwrapper t-align_left" style=""><div class="t509__content t-valign_top"><div class="t509__box"><div class="t-card__descr t-descr t-descr_sm" field="li_descr__1550591327653" ><strong>Практические задания: </strong>анализ предложенных статей, видео - роликов, отрывков фильмов и использование других форм погружения в изучение ценностного ряда каждого уровня спирали (еженедельно: выполнение упражнений в удобное для участника время; разбор наиболее ярких и сложных практик в эфире после получения заданий); <br /> <br /></div></div></div></div></div></div><div class="t509__separator t-clear" style=""></div><div class="t-item"><div class="t509__col t-col t-col_6 t509__mobileimg" itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://thb.tildacdn.com/tild6437-6333-4637-b030-643636613662/-/resizeb/20x/photo.JPG"><div class="t509__blockimg t-bgimg" data-original="https://static.tildacdn.com/tild6437-6333-4637-b030-643636613662/photo.JPG" 
+bgimgfield="li_img__1589016799118" data-image-width="1000" data-image-height="560" 
+style="background-image:url('https://thb.tildacdn.com/tild6437-6333-4637-b030-643636613662/-/resizeb/20x/photo.JPG');"
+></div></div><div class="t509__col t-col t-col_6 t509__leftcol"><div class="t509__textwrapper t-align_left" style=""><div class="t509__content t-valign_top"><div class="t509__box"><div class="t-card__descr t-descr t-descr_sm" field="li_descr__1589016799118" ><b>Записи трансляций с ведущим курса -</b> Ответы на вопросы по пройденному материалу<br /></div></div></div></div></div><div class="t509__col t-col t-col_6 t509__rightcol t509__desktopimg"><div class="t509__imgwrapper" style="max-width:1000px;" itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://thb.tildacdn.com/tild6437-6333-4637-b030-643636613662/-/resizeb/20x/photo.JPG"><div class="t509__blockimg t-bgimg" data-original="https://static.tildacdn.com/tild6437-6333-4637-b030-643636613662/photo.JPG" 
+bgimgfield="li_img__1589016799118" data-image-width="1000" data-image-height="560" 
+style="background-image:url('https://thb.tildacdn.com/tild6437-6333-4637-b030-643636613662/-/resizeb/20x/photo.JPG');"
+></div></div></div></div></div></div><style>@media (hover: hover), (min-width: 0\0) {#rec236999599 .t-section__bottomwrapper .t-btn:not(.t-animate_no-hover):hover {color: #ffffff !important;box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3) !important;}#rec236999599 .t-section__bottomwrapper .t-btn:not(.t-animate_no-hover):focus-visible {color: #ffffff !important;box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3) !important;}}</style></div><script>t_onReady(function () {
+t_onFuncLoad('t509_setHeight', function () {
+window.addEventListener('resize', t_throttle(function () {
+t509_setHeight('236999599');
+}));
+t509_setHeight('236999599');
+var rec = document.querySelector('#rec236999599');
+if (!rec) return;
+var wrapper = rec.querySelector('.t509');
+if (wrapper) {
+wrapper.addEventListener('displayChanged', function () {
+t509_setHeight('236999599');
+});
+}
+});
+});</script><style> #rec236999599 .t-card__descr { font-size: 20px; }</style></div><div id="rec236999600" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-record-type="30" ><!-- T015 --><div class="t015"><div class="t-container t-align_center"><div class="t-col t-col_10 t-prefix_1"><div class="t015__title t-title t-title_lg" field="title"><div style="font-size:42px;" data-customstyle="yes">Программа курса</div></div> </div></div></div><style> #rec236999600 .t015__uptitle { text-transform: uppercase; }</style></div><div id="rec236999601" class="r t-rec t-rec_pt_60 t-rec_pb_150" style="padding-top:60px;padding-bottom:150px; " data-record-type="191" ><!-- T142 --><div class="t142"><div class="t-container_100"><div class="t142__wrapone"><div class="t142__wraptwo"><a class="t-btn t142__submit t-btn_md"
+href="/programmsd1_1" target="" 
+style="color:#000000;border:3px solid #18b7cd;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="button"
+><span class="t142__text">Посмотреть программу</span></a></div></div></div></div><script>t_onReady(function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999601');
+});
+});
+window.addEventListener('load', function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999601');
+});
+});</script></div><div id="rec236999602" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-record-type="30" ><!-- T015 --><div class="t015"><div class="t-container t-align_center"><div class="t-col t-col_10 t-prefix_1"><div class="t015__title t-title t-title_lg" field="title"><div style="font-size:42px;" data-customstyle="yes">Уникальная методика<br /><span style="color: rgb(24, 183, 205);">ВДОХ</span> и <span style="color: rgb(11, 182, 148);">ВЫДОХ</span></div></div> </div></div></div><style> #rec236999602 .t015__uptitle { text-transform: uppercase; }</style></div><div id="rec236999603" class="r t-rec t-rec_pt_45 t-rec_pb_150" style="padding-top:45px;padding-bottom:150px; " data-record-type="191" ><!-- T142 --><div class="t142"><div class="t-container_100"><div class="t142__wrapone"><div class="t142__wraptwo"><a class="t-btn t142__submit t-btn_md"
+href="/unicmethod" target="" 
+style="color:#000000;border:3px solid #18b7cd;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="button"
+><span class="t142__text">Подробнее о методе</span></a></div></div></div></div><script>t_onReady(function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999603');
+});
+});
+window.addEventListener('load', function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999603');
+});
+});</script></div><div id="rec236999604" class="r t-rec t-rec_pt_0 t-rec_pb_105" style="padding-top:0px;padding-bottom:105px; " data-record-type="549" ><!-- T549 --><div class="t549"><div class="t-container"><div class="t549__col t-col t-col_3"><div class="t549__imgwrapper t-align_center"><div class="t549__bgimg t-margin_auto t-bgimg" data-original="https://static.tildacdn.com/tild6462-6438-4434-a365-393565373861/kisspng-computer-ico.png" 
+bgimgfield="img"
+style=" background-image: url('https://thb.tildacdn.com/tild6462-6438-4434-a365-393565373861/-/resizeb/20x/kisspng-computer-ico.png');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild6462-6438-4434-a365-393565373861/kisspng-computer-ico.png"></div></div><div class="t549__textwrapper t-align_center"><div class="t549__title t-name t-name_xl" field="title">Специализированное учебное пространство</div></div></div><div class="t549__col t-col t-col_3"><div class="t549__imgwrapper t-align_center"><div class="t549__arrow"><svg role="img" width="60" stroke="#18b7cd" fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 18.7"><path class="st0" d="M4.2 9.4h32.1"/><path class="st1" d="M31.3 13.4l5-4-5-4"/></svg></div><div class="t549__bgimg t-margin_auto t-bgimg" data-original="https://static.tildacdn.com/tild3934-6432-4032-a531-336164643330/ico-ytjpg.png" 
+bgimgfield="img2"
+style=" background-image: url('https://thb.tildacdn.com/tild3934-6432-4032-a531-336164643330/-/resizeb/20x/ico-ytjpg.png');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild3934-6432-4032-a531-336164643330/ico-ytjpg.png"></div></div><div class="t549__textwrapper t-align_center"><div class="t549__title t-name t-name_xl" field="title2">Записи видео трансляций</div></div></div><div class="t549__col t-col t-col_3"><div class="t549__imgwrapper t-align_center"><div class="t549__arrow"><svg role="img" width="60" stroke="#18b7cd" fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 18.7"><path class="st0" d="M4.2 9.4h32.1"/><path class="st1" d="M31.3 13.4l5-4-5-4"/></svg></div><div class="t549__bgimg t-margin_auto t-bgimg" data-original="https://static.tildacdn.com/tild3961-3966-4331-b762-633164336661/tn3_0_93851000_15167.jpg" 
+bgimgfield="img3"
+style=" background-image: url('https://thb.tildacdn.com/tild3961-3966-4331-b762-633164336661/-/resizeb/20x/tn3_0_93851000_15167.jpg');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild3961-3966-4331-b762-633164336661/tn3_0_93851000_15167.jpg"></div></div><div class="t549__textwrapper t-align_center"><div class="t549__title t-name t-name_xl" field="title3">Практические задания</div></div></div><div class="t549__col t-col t-col_3"><div class="t549__imgwrapper t-align_center"><div class="t549__arrow"><svg role="img" width="60" stroke="#18b7cd" fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 18.7"><path class="st0" d="M4.2 9.4h32.1"/><path class="st1" d="M31.3 13.4l5-4-5-4"/></svg></div><div class="t549__bgimg t-margin_auto t-bgimg" data-original="https://static.tildacdn.com/tild6563-3533-4466-a366-663464323266/head_tr_new234.png" 
+bgimgfield="img4"
+style=" background-image: url('https://thb.tildacdn.com/tild6563-3533-4466-a366-663464323266/-/resizeb/20x/head_tr_new234.png');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild6563-3533-4466-a366-663464323266/head_tr_new234.png"></div></div><div class="t549__textwrapper t-align_center"><div class="t549__title t-name t-name_xl" field="title4">Понимание принципов эволючионного мышления</div></div></div></div><div class="t-section__container t-container"><div class="t-col t-col_12"><div class="t-section__bottomwrapper t-clear t-align_center fadeinleft"><a 
+href="#rec236999633" 
+target="" 
+class="t-btn t-btn_md t-animate" data-animate-style="fadeinleft" data-animate-group="yes" 
+style="color:#000000;border:3px solid #ff7b00;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="bbutton"
+><table style="width:100%; height:100%;"><tr><td data-field="bbuttontitle">ПРОЙТИ ОБУЧЕНИЕ</td></tr></table></a></div></div></div><style>@media (hover: hover), (min-width: 0\0) {#rec236999604 .t-section__bottomwrapper .t-btn:not(.t-animate_no-hover):hover {color: #ff7b00 !important;}#rec236999604 .t-section__bottomwrapper .t-btn:not(.t-animate_no-hover):focus-visible {color: #ff7b00 !important;}}</style></div><style> #rec236999604 .t549__title { font-size: 20px; color: #000000; }</style></div><div id="rec236999607" class="r t-rec t-rec_pt_75 t-rec_pb_0" style="padding-top:75px;padding-bottom:0px; " data-animationappear="off" data-record-type="852" ><!-- t852 --><div class="t852"><div class="t-section__container t-container"><div class="t-col t-col_12"><div class="t-section__topwrapper t-align_center"><div class="t-section__title t-title t-title_xs" field="btitle">Образовательная программа <br />разработана и представляется</div> </div></div></div><div class="t852__container t-card__container t852__container_mobile-grid"><div class="t-card__col t-card__col_withoutbtn t852__col t-col t-col_6 t-align_left t-item t852__col_mobile-grid"><div class="t852__content"><div class="t852__imgwrapper " ><div class="t852__bgimg t-bgimg" data-original="https://static.tildacdn.com/tild3730-3962-4062-b737-613438623365/__1.png" 
+bgimgfield="li_img__1531213934941"
+style="background-image:url('https://thb.tildacdn.com/tild3730-3962-4062-b737-613438623365/-/resizeb/20x/__1.png');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild3730-3962-4062-b737-613438623365/__1.png"></div></div><div class="t852__textwrapper"><div class="t-card__title t-name t-name_xl" field="li_title__1531213934941"><a 
+href="https://www.humanemergence.ru/" 
+class="t-card__link" 
+id="cardtitle1_236999607" 
+target="_blank" ><div style="color:#000000;" data-customstyle="yes">Центр становления человечности<br /><br /></div></a></div><div class="t-card__descr t-descr t-descr_sm" field="li_descr__1531213934941"><strong>Просветительская некоммерческая организация, призванная:</strong> <br /><br /> - создавать культурные коды для утверждения в обществе интегрального, холистического, пост-рационального мировоззрения <br /><br /><br /> - информировать об открытых и коммерческих образовательных мероприятиях, организуемых вокруг такого мировоззрения <br /><br /><br /> - устанавливать социальное взаимодействие между русскоязычными экспертами и практиками, которые применяют в жизни идеи вертикального и интегрального <br /> развития <br /></div><style> #rec236999607 .t-card__descr { font-size: 20px; }</style></div></div></div><div class="t-card__col t-card__col_withoutbtn t852__col t-col t-col_6 t-align_left t-item t852__col_mobile-grid"><div class="t852__content"><div class="t852__imgwrapper " ><div class="t852__bgimg t-bgimg" data-original="https://static.tildacdn.com/tild3237-3738-4335-a462-316431313761/__1.png" 
+bgimgfield="li_img__1532684793537"
+style="background-image:url('https://thb.tildacdn.com/tild3237-3738-4335-a462-316431313761/-/resizeb/20x/__1.png');"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild3237-3738-4335-a462-316431313761/__1.png"></div></div><div class="t852__textwrapper"><div class="t-card__title t-name t-name_xl" field="li_title__1532684793537"><a 
+href="https://mir.education/" 
+class="t-card__link" 
+id="cardtitle2_236999607" 
+target="_blank" >М.И.Р. - Методы Интегрального Развития<br /><br /></a></div><div class="t-card__descr t-descr t-descr_sm" field="li_descr__1532684793537"><strong><span data-redactor-tag="span" style="color: rgb(0, 0, 0);">Коммерческое партнёрство тренеров, коучей, консультантов и экспертов, призванное:<br /></span></strong><br /> - развивать теорию и практику интегрального, целостного подхода к развитию людей и организаций<br /><br /> - проводить авторские и сертификационные образовательные программы, направленные на изучение моделей вертикального и интегрального развития<br /><br /> - помогать коммерческим организациям, вставшим на путь выстраивания живых и человечных взаимодействий внутри коллектива<br /><br /> - выращивать корпоративные культуры, учитывая и применяя естественные и органичные законы эволюции ценностей внутри человеческих систем<br /></div><style> #rec236999607 .t-card__descr { font-size: 20px; }</style></div></div></div></div></div><script>t_onReady(function () {
+t_onFuncLoad('t852_init', function () {
+t852_init('236999607');
+});
+});</script></div><div id="rec236999608" class="r t-rec t-rec_pt_120 t-rec_pb_0" style="padding-top:120px;padding-bottom:0px; " data-record-type="795" ><!-- T795 --><div class="t795"><div class="t-container t-align_center"><div class="t-col t-col_12 "><div class="t795__descr t-descr t-descr_xl t-margin_auto" field="descr"><strong>Хотите присоединиться? </strong><br /><br /></div> </div></div></div></div><div id="rec236999609" class="r t-rec t-rec_pt_0 t-rec_pb_105" style="padding-top:0px;padding-bottom:105px; " data-record-type="191" ><!-- T142 --><div class="t142"><div class="t-container_100"><div class="t142__wrapone"><div class="t142__wraptwo"><a class="t-btn t142__submit t-btn_md"
+href="#popup:embedcode4" target="" 
+style="color:#000000;border:3px solid #ff7b00;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="button"
+><span class="t142__text">Оставьте заявку</span></a></div></div></div></div><script>t_onReady(function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999609');
+});
+});
+window.addEventListener('load', function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999609');
+});
+});</script></div><div id="rec236999610" class="r t-rec t-rec_pt_0 t-rec_pb_150" style="padding-top:0px;padding-bottom:150px; " data-record-type="594" ><!-- t594 --><div class="t594"><div class="t-section__container t-container"><div class="t-col t-col_12"><div class="t-section__topwrapper t-align_center"><div class="t-section__title t-title t-title_xs" field="btitle"><br /><br />Наши партнёры</div> </div></div></div><div class="t594__container t-card__container t-container"><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="https://valuematch.net/en/" class="t-card__link" target="_blank"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild6531-3833-4663-b039-353632323866/-/empty/VMlogo2.png" data-original="https://static.tildacdn.com/tild6531-3833-4663-b039-353632323866/VMlogo2.png" 
+imgfield="li_img__1481205139575"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="https://integralcity.com/" class="t-card__link" target="_blank"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild6638-6533-4639-b432-666463663665/-/empty/logo_2x.png" data-original="https://static.tildacdn.com/tild6638-6533-4639-b432-666463663665/logo_2x.png" 
+imgfield="li_img__1576075164660"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="http://humanemergence.de/" class="t-card__link" target="_blank"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild3739-6332-4561-a263-666335636330/-/empty/CHE-DACH-300x51.png" data-original="https://static.tildacdn.com/tild3739-6332-4561-a263-666335636330/CHE-DACH-300x51.png" 
+imgfield="li_img__1576075229436"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="https://icpcentre.org/" class="t-card__link" target="_blank"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild3032-6434-4262-b431-626432616164/-/empty/101d28cb759388e07bb3.png" data-original="https://static.tildacdn.com/tild3032-6434-4262-b431-626432616164/101d28cb759388e07bb3.png" 
+imgfield="li_img__1481205877302"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="https://tboutique.ru/" class="t-card__link" target="_blank"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild6438-3732-4936-a635-333932326434/-/empty/BUTIQUE.png" data-original="https://static.tildacdn.com/tild6438-3732-4936-a635-333932326434/BUTIQUE.png" 
+imgfield="li_img__1576082776464"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="http://spiraldynamics.by/" class="t-card__link"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild6561-3730-4133-b939-633163353330/-/empty/green.png" data-original="https://static.tildacdn.com/tild6561-3730-4133-b939-633163353330/green.png" 
+imgfield="li_img__1589062299083"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="http://wealleco.com/" class="t-card__link"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild6264-6162-4531-b663-316362323535/-/empty/wealleco_-08.png" data-original="https://static.tildacdn.com/tild6264-6162-4531-b663-316362323535/wealleco_-08.png" 
+imgfield="li_img__1579433368024"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="http://livingcities.ru/" class="t-card__link" target="_blank"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild3534-3262-4335-b262-313966333235/-/empty/001jg.png" data-original="https://static.tildacdn.com/tild3534-3262-4335-b262-313966333235/001jg.png" 
+imgfield="li_img__1481205129244"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="https://glorium.ru/" class="t-card__link" target="_blank"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild3637-3538-4232-a462-623936373936/-/empty/2035643.png" data-original="https://static.tildacdn.com/tild3637-3538-4232-a462-623936373936/2035643.png" 
+imgfield="li_img__1481205879887"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="http://integralnetwork.eu/" class="t-card__link"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild3533-3230-4633-b231-666336656561/-/empty/82034639_47369011333.jpg" data-original="https://static.tildacdn.com/tild3533-3230-4633-b231-666336656561/82034639_47369011333.jpg" 
+imgfield="li_img__1579433328010"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="https://vk.com/integral_space" class="t-card__link" target="_blank"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild6435-3636-4733-b630-323462323135/-/empty/79337464_24986411770.png" data-original="https://static.tildacdn.com/tild6435-3636-4733-b630-323462323135/79337464_24986411770.png" 
+imgfield="li_img__1481203544538"
+style="max-width:160px;" alt=""></a></div><div class="t-col t-card__col t-card__col_withoutbtn t594__item t594__item_4-in-row"><a href="https://kak4coach.ru/" class="t-card__link"><img class="t594__img t-img " 
+src="https://thb.tildacdn.com/tild6561-3334-4634-a534-636465386161/-/empty/---.gif" data-original="https://static.tildacdn.com/tild6561-3334-4634-a534-636465386161/---.gif" 
+imgfield="li_img__1579171354220"
+style="max-width:160px;" alt=""></a></div></div></div><script>t_onReady(function() {
+t_onFuncLoad('t594_init', function () {
+t594_init('236999610');
+});
+});</script></div><div id="rec238772465" class="r t-rec" style=" " data-animationappear="off" data-record-type="796" ><!-- T796 --><div class="t796"><div class="t796__shape-border t796__shape-border_top-flip"><svg role="presentation" class="t796__svg" style="height:8vw;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" preserveAspectRatio="none"><path d="M1280 200H0V0l1280 195.5v4.5z"/></svg></div></div><script>t_onReady(function () {
+t_onFuncLoad('t796_init', function () {
+t796_init('238772465');
+});
+});</script></div><div id="rec236999612" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-record-type="542" ><!-- T542 --><!-- cover --><div class="t-cover" id="recorddiv236999612"bgimgfield="img"style="height:120vh;background-image:url('https://thb.tildacdn.com/tild3538-3430-4939-b464-393831646134/-/resize/20x/_A04096045y46u7.png');"><div class="t-cover__carrier" id="coverCarry236999612"data-content-cover-id="236999612"data-content-cover-bg="https://static.tildacdn.com/tild3538-3430-4939-b464-393831646134/_A04096045y46u7.png"data-display-changed="true"data-content-cover-height="120vh"data-content-cover-parallax="fixed"style="height:120vh; "itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild3538-3430-4939-b464-393831646134/_A04096045y46u7.png"></div><div class="t-cover__filter" style="height:120vh;background-image: -moz-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));background-image: -webkit-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));background-image: -o-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));background-image: -ms-linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));background-image: linear-gradient(top, rgba(0,0,0,0.0), rgba(0,0,0,0.0));filter: progid:DXImageTransform.Microsoft.gradient(startColorStr='#fe000000', endColorstr='#fe000000');"></div><div class="t542" ><div class="t-container"><div class="t-cover__wrapper t-valign_middle" style="height:120vh;"><div class="t-col t-col_6 t-prefix_6 t-align_left"><div data-hook-content="covercontent"><div
+class="t542__wrapper t542__wrapper_desktop t-align_left"><div class="t542__title t-heading t-heading_lg t542__bottommargin_sm " field="title">Гарантируем:<br /><br />1. Удовлетворённость курсом<br /><br />2. Расширение угла зрения<br /><br />3. Новые глубины познания<br /><br />4. Массу инсайтов<br /><br /><br /></div><div class="t542__descr t-descr t-descr_sm t542__bottommargin_lg " field="descr"><div style="color:#18b7cd;" data-customstyle="yes"></div></div><div class="t542__text t-text t-text_sm " field="text"><div style="color:#ffffff;" data-customstyle="yes"> Анатолий Баляев и Альянс «ВСЁ СВЯЗАНО»<br /></div></div></div></div></div></div></div></div></div><div class="t542_mobile" ><div class="t-container"><div class="t-col t-col_12"><div class="t542__wrapper t-align_left"><div class="t542__title t-heading t-heading_lg t542__bottommargin_sm" field="title">Гарантируем:<br /><br />1. Удовлетворённость курсом<br /><br />2. Расширение угла зрения<br /><br />3. Новые глубины познания<br /><br />4. Массу инсайтов<br /><br /><br /></div><div class="t542__descr t-descr t-descr_sm t542__bottommargin_lg" field="descr"><div style="color:#18b7cd;" data-customstyle="yes"></div></div><div class="t542__text t-text t-text_sm" field="text"><div style="color:#ffffff;" data-customstyle="yes"> Анатолий Баляев и Альянс «ВСЁ СВЯЗАНО»<br /></div></div></div></div></div></div><style> #rec236999612 .t542__descr { font-size: 20px; max-width: 700; } #rec236999612 .t542__text { font-size: 20px; }</style><script>t_onReady(function () {
+t_onFuncLoad('t542_init', function () {
+t542_init('#rec236999612'); 
+});
+});</script><style>@media screen and (max-width: 960px) { 
+#rec236999612 .t-cover, 
+#rec236999612 .t-cover__carrier, 
+#rec236999612 .t-cover__filter {
+height: 500px !important;
+}
+}
+@media screen and (max-width: 640px) { 
+#rec236999612 .t-cover, 
+#rec236999612 .t-cover__carrier, 
+#rec236999612 .t-cover__filter {
+height: 360px !important;
+}
+}
+@media screen and (max-width: 480px) { 
+#rec236999612 .t-cover, 
+#rec236999612 .t-cover__carrier, 
+#rec236999612 .t-cover__filter {
+height: 240px !important;
+}
+} </style></div><div id="rec238772581" class="r t-rec" style=" " data-animationappear="off" data-record-type="796" ><!-- T796 --><div class="t796"><div class="t796__shape-border t796__shape-border_bottom"><svg role="presentation" class="t796__svg" style="height:8vw;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" preserveAspectRatio="none"><path d="M1280 200H0V0l1280 195.5v4.5z"/></svg></div></div><script>t_onReady(function () {
+t_onFuncLoad('t796_init', function () {
+t796_init('238772581');
+});
+});</script></div><div id="rec236999613" class="r t-rec t-rec_pt_150 t-rec_pb_15" style="padding-top:150px;padding-bottom:15px; " data-record-type="508" ><!-- t508 --><div class="t508"><div class="t-section__container t-container"><div class="t-col t-col_12"><div class="t-section__topwrapper t-align_center"><div class="t-section__title t-title t-title_xs" field="btitle">Основания гарантий</div> </div></div></div><ul role="list" class="t508__container t-container"><li class="t-col t-col_8 t-prefix_2 t-item t-list__item "
+><div class="t-cell t-valign_middle"><svg role="presentation" class="t508__checkmark" style="width:55px; height:55px;" fill="#18b7cd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50.1 98.9c-26.7 0-48.5-21.8-48.5-48.5S23.4 1.9 50.1 1.9c8.9 0 17.5 2.4 25.1 7 .7.4.9 1.4.5 2.1-.4.7-1.4.9-2.1.5C66.5 7.2 58.4 5 50.1 5 25 4.9 4.6 25.3 4.6 50.4S25 95.9 50.1 95.9s45.5-20.4 45.5-45.5c0-3.2-.3-6.4-1-9.5-.2-.8.3-1.6 1.2-1.8.8-.2 1.6.3 1.8 1.2.7 3.3 1.1 6.7 1.1 10.1-.1 26.7-21.8 48.5-48.6 48.5z" /><path d="M50.1 63.9c-.4 0-.8-.2-1.1-.4L24.8 39.2c-.6-.6-.6-1.5 0-2.1.6-.6 1.5-.6 2.1 0l23.2 23.2 46.8-48c.6-.6 1.5-.6 2.1 0 .6.6.6 1.5 0 2.1l-47.8 49c-.3.3-.7.5-1.1.5z" /></svg></div><div class="t508__textwrapper t-cell t-valign_middle" style=""><div class="t-name t-name_md " field="li_title__1476889049104">11000 человек прошло нашу систему тестирования<br /><strong></strong><br /></div></div></li><li class="t-col t-col_8 t-prefix_2 t-item t-list__item "
+><div class="t-cell t-valign_middle"><svg role="presentation" class="t508__checkmark" style="width:55px; height:55px;" fill="#18b7cd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50.1 98.9c-26.7 0-48.5-21.8-48.5-48.5S23.4 1.9 50.1 1.9c8.9 0 17.5 2.4 25.1 7 .7.4.9 1.4.5 2.1-.4.7-1.4.9-2.1.5C66.5 7.2 58.4 5 50.1 5 25 4.9 4.6 25.3 4.6 50.4S25 95.9 50.1 95.9s45.5-20.4 45.5-45.5c0-3.2-.3-6.4-1-9.5-.2-.8.3-1.6 1.2-1.8.8-.2 1.6.3 1.8 1.2.7 3.3 1.1 6.7 1.1 10.1-.1 26.7-21.8 48.5-48.6 48.5z" /><path d="M50.1 63.9c-.4 0-.8-.2-1.1-.4L24.8 39.2c-.6-.6-.6-1.5 0-2.1.6-.6 1.5-.6 2.1 0l23.2 23.2 46.8-48c.6-.6 1.5-.6 2.1 0 .6.6.6 1.5 0 2.1l-47.8 49c-.3.3-.7.5-1.1.5z" /></svg></div><div class="t508__textwrapper t-cell t-valign_middle" style=""><div class="t-name t-name_md " field="li_title__1588537313091">6000 клиентов применяют Спиральную Динамику <br /><br /></div></div></li><li class="t-col t-col_8 t-prefix_2 t-item t-list__item "
+><div class="t-cell t-valign_middle"><svg role="presentation" class="t508__checkmark" style="width:55px; height:55px;" fill="#18b7cd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50.1 98.9c-26.7 0-48.5-21.8-48.5-48.5S23.4 1.9 50.1 1.9c8.9 0 17.5 2.4 25.1 7 .7.4.9 1.4.5 2.1-.4.7-1.4.9-2.1.5C66.5 7.2 58.4 5 50.1 5 25 4.9 4.6 25.3 4.6 50.4S25 95.9 50.1 95.9s45.5-20.4 45.5-45.5c0-3.2-.3-6.4-1-9.5-.2-.8.3-1.6 1.2-1.8.8-.2 1.6.3 1.8 1.2.7 3.3 1.1 6.7 1.1 10.1-.1 26.7-21.8 48.5-48.6 48.5z" /><path d="M50.1 63.9c-.4 0-.8-.2-1.1-.4L24.8 39.2c-.6-.6-.6-1.5 0-2.1.6-.6 1.5-.6 2.1 0l23.2 23.2 46.8-48c.6-.6 1.5-.6 2.1 0 .6.6.6 1.5 0 2.1l-47.8 49c-.3.3-.7.5-1.1.5z" /></svg></div><div class="t508__textwrapper t-cell t-valign_middle" style=""><div class="t-name t-name_md " field="li_title__1588536535407">9 из 10 в восторге от курса <br /><br /></div></div></li><li class="t-col t-col_8 t-prefix_2 t-item t-list__item "
+><div class="t-cell t-valign_middle"><svg role="presentation" class="t508__checkmark" style="width:55px; height:55px;" fill="#18b7cd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50.1 98.9c-26.7 0-48.5-21.8-48.5-48.5S23.4 1.9 50.1 1.9c8.9 0 17.5 2.4 25.1 7 .7.4.9 1.4.5 2.1-.4.7-1.4.9-2.1.5C66.5 7.2 58.4 5 50.1 5 25 4.9 4.6 25.3 4.6 50.4S25 95.9 50.1 95.9s45.5-20.4 45.5-45.5c0-3.2-.3-6.4-1-9.5-.2-.8.3-1.6 1.2-1.8.8-.2 1.6.3 1.8 1.2.7 3.3 1.1 6.7 1.1 10.1-.1 26.7-21.8 48.5-48.6 48.5z" /><path d="M50.1 63.9c-.4 0-.8-.2-1.1-.4L24.8 39.2c-.6-.6-.6-1.5 0-2.1.6-.6 1.5-.6 2.1 0l23.2 23.2 46.8-48c.6-.6 1.5-.6 2.1 0 .6.6.6 1.5 0 2.1l-47.8 49c-.3.3-.7.5-1.1.5z" /></svg></div><div class="t508__textwrapper t-cell t-valign_middle" style=""><div class="t-name t-name_md " field="li_title__1476889075209">99,9% положительных отзывов <br /><br /></div></div></li></ul></div></div><div id="rec236999614" class="r t-rec t-rec_pt_150 t-rec_pb_150" style="padding-top:150px;padding-bottom:150px; " data-record-type="191" ><!-- T142 --><div class="t142"><div class="t-container_100"><div class="t142__wrapone"><div class="t142__wraptwo"><a class="t-btn t142__submit t-btn_md"
+href="#rec236999633" target="" 
+style="color:#000000;border:3px solid #ff7b00;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="button"
+><span class="t142__text">ПРИСОЕДИНИТЬСЯ К КУРСУ</span></a></div></div></div></div><script>t_onReady(function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999614');
+});
+});
+window.addEventListener('load', function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999614');
+});
+});</script></div><div id="rec236999615" class="r t-rec t-rec_pt_0 t-rec_pb_60" style="padding-top:0px;padding-bottom:60px; " data-record-type="30" ><!-- T015 --><div class="t015"><div class="t-container t-align_center"><div class="t-col t-col_10 t-prefix_1"><div class="t015__title t-title t-title_lg" field="title"><div style="font-size:42px;" data-customstyle="yes">Отзыв с прошлого курса</div></div> <div class="t015__descr t-descr t-descr_xl" field="descr">(десятки аналогичных готовы предоставить по запросу)</div> </div></div></div><style> #rec236999615 .t015__uptitle { text-transform: uppercase; }</style></div><div id="rec236999616" class="r t-rec t-rec_pt_0 t-rec_pb_165" style="padding-top:0px;padding-bottom:165px; " data-record-type="4" ><!-- T121 --><div class="t121"><center><div class="t-video-lazyload t-width t-width_10" style="height:540px;" data-videolazy-type="youtube" data-videolazy-id="tJlGLWMBfT4" data-blocklazy-id="236999616" data-videolazy-load="false" data-videolazy-height="540px"></div></center></div><script>t_onReady(function () {
+var rec = document.getElementById('rec236999616');
+if (!rec) return;
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999616');
+window.addEventListener('scroll', t_throttle(function() {
+t121_setHeight('236999616');
+}));
+});
+window.onload = function () {
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999616');
+});
+};
+window.addEventListener('resize', function () {
+var tableView = document.getElementById('allrecordstable');
+if (tableView) {
+var videoLazyLoad = rec.querySelector('.t-video-lazyload');
+if (!videoLazyLoad) return;
+videoLazyLoad.style.height = '540px';
+var videoLazyLoadIframe = videoLazyLoad.querySelector('iframe');
+if (!videoLazyLoadIframe) return;
+videoLazyLoadIframe.height = '540';
+} else {
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999616');
+});
+}
+});
+var wrapperBlock = rec.querySelector('.t121');
+if (wrapperBlock) {
+t_onFuncLoad('t121_setHeight', function () {
+wrapperBlock.addEventListener('displayChanged', function () {
+t121_setHeight('236999616');
+});
+});
+}
+});</script></div><div id="rec236999617" class="r t-rec t-rec_pt_0 t-rec_pb_60" style="padding-top:0px;padding-bottom:60px; " data-record-type="30" ><!-- T015 --><div class="t015"><div class="t-container t-align_center"><div class="t-col t-col_10 t-prefix_1"><div class="t015__title t-title t-title_lg" field="title"><div style="font-size:42px;" data-customstyle="yes">Отзывы об Анатолии Баляеве</div></div> </div></div></div><style> #rec236999617 .t015__uptitle { text-transform: uppercase; }</style></div><div id="rec236999618" class="r t-rec t-rec_pt_0 t-rec_pb_75" style="padding-top:0px;padding-bottom:75px; " data-record-type="4" ><!-- T121 --><div class="t121"><center><div class="t-video-lazyload t-width t-width_10" style="height:540px;" data-videolazy-type="youtube" data-videolazy-id="POtYIU6_Rnk" data-blocklazy-id="236999618" data-videolazy-load="false" data-videolazy-height="540px"></div></center></div><script>t_onReady(function () {
+var rec = document.getElementById('rec236999618');
+if (!rec) return;
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999618');
+window.addEventListener('scroll', t_throttle(function() {
+t121_setHeight('236999618');
+}));
+});
+window.onload = function () {
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999618');
+});
+};
+window.addEventListener('resize', function () {
+var tableView = document.getElementById('allrecordstable');
+if (tableView) {
+var videoLazyLoad = rec.querySelector('.t-video-lazyload');
+if (!videoLazyLoad) return;
+videoLazyLoad.style.height = '540px';
+var videoLazyLoadIframe = videoLazyLoad.querySelector('iframe');
+if (!videoLazyLoadIframe) return;
+videoLazyLoadIframe.height = '540';
+} else {
+t_onFuncLoad('t121_setHeight', function () {
+t121_setHeight('236999618');
+});
+}
+});
+var wrapperBlock = rec.querySelector('.t121');
+if (wrapperBlock) {
+t_onFuncLoad('t121_setHeight', function () {
+wrapperBlock.addEventListener('displayChanged', function () {
+t121_setHeight('236999618');
+});
+});
+}
+});</script></div><div id="rec236999619" class="r t-rec t-rec_pt_0 t-rec_pb_105" style="padding-top:0px;padding-bottom:105px; " data-record-type="251" ><!-- T223 --><div class="t223"><div class="t-container"><div class="t223-col t-col t-col_6"><div class="t-video-lazyload" data-videolazy-type="youtube" data-videolazy-id="8QHpACsJlrk" data-blocklazy-id="236999619" data-videolazy-load="false" data-videolazy-height="315" data-videolazy-two-id="1"></div><div class="t223__blocktext t-text t-text_sm" field="text"><div style="font-size:20px;" data-customstyle="yes"><strong>Вадим Демчог </strong><br /><span style="color: rgb(0, 0, 0);">Актёр театра и кино, режиссёр, кандидат психологических наук</span> <br /></div></div> </div> <div class="t223-col t223-col_right t-col t-col_6"><div class="t-video-lazyload" data-videolazy-type="youtube" data-videolazy-id="NyVM83jTQ9o" data-blocklazy-id="236999619" data-videolazy-load="false" data-videolazy-height="315" data-videolazy-two-id="2"></div><div class="t223__blocktext t-text t-text_sm" field="text2"><div style="font-size:20px;" data-customstyle="yes"><strong></strong><strong>Андрей Парабеллум </strong><br /><span style="color: rgb(0, 0, 0);">Предприниматель </span><br /></div></div> </div></div></div><script type="text/javascript">t_onReady(function () {
+var rec = document.getElementById('rec236999619');
+if (!rec) return;
+t_onFuncLoad('t223_initThumbnail', function () {
+t223_initThumbnail(rec);
+});
+t_onFuncLoad('t223_setHeight', function () {
+t223_setHeight(rec);
+});
+if (typeof jQuery !== 'undefined') {
+$('.t223').bind('displayChanged', function () {
+t223_setHeight(rec);
+});
+$('.t223').bind('displayChanged', function () {
+t223_initThumbnail(rec);
+});
+} else {
+var recWrapper = rec.querySelector('.t223');
+if (recWrapper) {
+recWrapper.addEventListener('displayChanged', function () {
+t_onFuncLoad('t223_setHeight', function () {
+t223_setHeight(rec);
+});
+t_onFuncLoad('t223_initThumbnail', function () {
+t223_initThumbnail(rec);
+});
+});
+}
+}
+t_onFuncLoad('t223_setHeight', function () {
+window.addEventListener(
+'scroll',
+t_throttle(function () {
+t223_setHeight(rec);
+}, 200)
+);
+});
+t_onFuncLoad('t223_initThumbnail', function () {
+window.addEventListener(
+'scroll',
+t_throttle(function () {
+t223_initThumbnail(rec);
+}, 200)
+);
+});
+window.addEventListener('resize', function () {
+t_onFuncLoad('t223_initThumbnail', function () {
+t223_initThumbnail(rec);
+});
+});
+});
+function t223_setHeight (rec) {
+var videoLazy = rec.querySelectorAll('.t-video-lazyload');
+if (!videoLazy.length) return;
+Array.prototype.forEach.call(videoLazy, function (video) {
+var videoIframe = video.querySelector('iframe');
+var videoWidth = parseInt(window.getComputedStyle(video).width, 10);
+var computedHeight = videoWidth / (16 / 9);
+video.style.height = computedHeight + 'px';
+if (videoIframe) {
+videoIframe.height = computedHeight;
+}
+setTimeout(function () {
+var videoIframe = video.querySelector('iframe');
+if (videoIframe) {
+videoIframe.height = computedHeight;
+}
+}, 300);
+});
+};</script> </div><div id="rec236999620" class="r t-rec t-rec_pt_0 t-rec_pb_150" style="padding-top:0px;padding-bottom:150px; " data-record-type="251" ><!-- T223 --><div class="t223"><div class="t-container"><div class="t223-col t-col t-col_6"><div class="t-video-lazyload" data-videolazy-type="youtube" data-videolazy-id="xVjMK5NrUz4" data-blocklazy-id="236999620" data-videolazy-load="false" data-videolazy-height="315" data-videolazy-two-id="1"></div><div class="t223__blocktext t-text t-text_sm" field="text"><div style="font-size:20px;" data-customstyle="yes"><b>Михаил Кузнецов<br /></b>Предприниматель</div></div> </div> <div class="t223-col t223-col_right t-col t-col_6"><div class="t-video-lazyload" data-videolazy-type="youtube" data-videolazy-id="AL2QOpolY58" data-blocklazy-id="236999620" data-videolazy-load="false" data-videolazy-height="315" data-videolazy-two-id="2"></div><div class="t223__blocktext t-text t-text_sm" field="text2"><div style="font-size:20px;" data-customstyle="yes"><b>Концерн "Энергомера"<br /></b>Коллектив</div></div> </div></div></div><script type="text/javascript">t_onReady(function () {
+var rec = document.getElementById('rec236999620');
+if (!rec) return;
+t_onFuncLoad('t223_initThumbnail', function () {
+t223_initThumbnail(rec);
+});
+t_onFuncLoad('t223_setHeight', function () {
+t223_setHeight(rec);
+});
+if (typeof jQuery !== 'undefined') {
+$('.t223').bind('displayChanged', function () {
+t223_setHeight(rec);
+});
+$('.t223').bind('displayChanged', function () {
+t223_initThumbnail(rec);
+});
+} else {
+var recWrapper = rec.querySelector('.t223');
+if (recWrapper) {
+recWrapper.addEventListener('displayChanged', function () {
+t_onFuncLoad('t223_setHeight', function () {
+t223_setHeight(rec);
+});
+t_onFuncLoad('t223_initThumbnail', function () {
+t223_initThumbnail(rec);
+});
+});
+}
+}
+t_onFuncLoad('t223_setHeight', function () {
+window.addEventListener(
+'scroll',
+t_throttle(function () {
+t223_setHeight(rec);
+}, 200)
+);
+});
+t_onFuncLoad('t223_initThumbnail', function () {
+window.addEventListener(
+'scroll',
+t_throttle(function () {
+t223_initThumbnail(rec);
+}, 200)
+);
+});
+window.addEventListener('resize', function () {
+t_onFuncLoad('t223_initThumbnail', function () {
+t223_initThumbnail(rec);
+});
+});
+});
+function t223_setHeight (rec) {
+var videoLazy = rec.querySelectorAll('.t-video-lazyload');
+if (!videoLazy.length) return;
+Array.prototype.forEach.call(videoLazy, function (video) {
+var videoIframe = video.querySelector('iframe');
+var videoWidth = parseInt(window.getComputedStyle(video).width, 10);
+var computedHeight = videoWidth / (16 / 9);
+video.style.height = computedHeight + 'px';
+if (videoIframe) {
+videoIframe.height = computedHeight;
+}
+setTimeout(function () {
+var videoIframe = video.querySelector('iframe');
+if (videoIframe) {
+videoIframe.height = computedHeight;
+}
+}, 300);
+});
+};</script> </div><div id="rec236999621" class="r t-rec t-rec_pt_0 t-rec_pb_165" style="padding-top:0px;padding-bottom:165px; " data-record-type="191" ><!-- T142 --><div class="t142"><div class="t-container_100"><div class="t142__wrapone"><div class="t142__wraptwo"><a class="t-btn t142__submit t-btn_md"
+href="#rec236999633" target="" 
+style="color:#000000;border:3px solid #ff7b00;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;" data-buttonfieldset="button"
+><span class="t142__text">ЗАПИСАТЬСЯ НА КУРС</span></a></div></div></div></div><script>t_onReady(function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999621');
+});
+});
+window.addEventListener('load', function () {
+t_onFuncLoad('t142_checkSize', function () {
+t142_checkSize('236999621');
+});
+});</script></div><div id="rec236999622" class="r t-rec t-rec_pt_15 t-rec_pb_90" style="padding-top:15px;padding-bottom:90px; " data-record-type="30" ><!-- T015 --><div class="t015"><div class="t-container t-align_center"><div class="t-col t-col_10 t-prefix_1"><div class="t015__title t-title t-title_lg" field="title"><div style="font-size:42px;" data-customstyle="yes">Благодарственные и <br />рекомендательные письма</div></div> </div></div></div><style> #rec236999622 .t015__uptitle { text-transform: uppercase; }</style></div><div id="rec236999623" class="r t-rec t-rec_pt_75 t-rec_pb_165" style="padding-top:75px;padding-bottom:165px; " data-animationappear="off" data-record-type="418" ><!-- T418 --><div class="t418"><div style="width: 0; height: 0; overflow: hidden;"><div class="t418__height t-width t-width_6" data-auto-correct-mobile-width="false" style="height:500px;"></div></div><div class="t418__gallery"><div class="t-container_100"><div class="t418__wrapper t-width t-width_6"><div class="t418__slider t-width t-width_6" style="height: 500px;"><ul class="t418__slidecontainer" data-auto-correct-mobile-width="false" data-slide-pos="0"><li class="t418__item t-width t-width_6" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild3365-6636-4433-b562-313438393930/ICP.JPG" 
+bgimgfield="gi_img__0" 
+style="background-image: url('https://thb.tildacdn.com/tild3365-6636-4433-b562-313438393930/-/resizeb/20x/ICP.JPG');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild3365-6636-4433-b562-313438393930/ICP.JPG"></div></li><li class="t418__item t-width t-width_6" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild3764-3062-4664-b635-626239396562/qer234.JPG" 
+bgimgfield="gi_img__1" 
+style="background-image: url('https://thb.tildacdn.com/tild3764-3062-4664-b635-626239396562/-/resizeb/20x/qer234.JPG');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild3764-3062-4664-b635-626239396562/qer234.JPG"></div></li><li class="t418__item t-width t-width_6" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild6539-6436-4934-a433-343762646434/____.jpg" 
+bgimgfield="gi_img__2" 
+style="background-image: url('https://thb.tildacdn.com/tild6539-6436-4934-a433-343762646434/-/resizeb/20x/____.jpg');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild6539-6436-4934-a433-343762646434/____.jpg"></div></li></ul></div></div></div><div class="t418__next t418__control"></div><div class="t418__previous t418__control"></div></div></div><script>t_onReady(function() {
+t_onFuncLoad('t418_init', function() {
+t418_init('236999623');
+});
+});</script></div><div id="rec236999624" class="r t-rec t-rec_pt_45 t-rec_pb_60" style="padding-top:45px;padding-bottom:60px; " data-record-type="30" ><!-- T015 --><div class="t015"><div class="t-container t-align_center"><div class="t-col t-col_10 t-prefix_1"><div class="t015__title t-title t-title_lg" field="title"><div style="font-size:42px;" data-customstyle="yes">Наш подход к сервису</div></div> </div></div></div><style> #rec236999624 .t015__uptitle { text-transform: uppercase; }</style></div><div id="rec236999625" class="r t-rec t-rec_pt_0 t-rec_pb_195" style="padding-top:0px;padding-bottom:195px; " data-animationappear="off" data-record-type="418" ><!-- T418 --><div class="t418"><div style="width: 0; height: 0; overflow: hidden;"><div class="t418__height t-width t-width_12" data-auto-correct-mobile-width="false" style="height:500px;"></div></div><div class="t418__gallery"><div class="t-container_100"><div class="t418__wrapper t-width t-width_12"><div class="t418__slider t-width t-width_12" style="height: 500px;"><ul class="t418__slidecontainer" data-auto-correct-mobile-width="false" data-slide-pos="0"><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild6662-3365-4334-b862-643933376263/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__0" 
+style="background-image: url('https://thb.tildacdn.com/tild6662-3365-4334-b862-643933376263/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild6662-3365-4334-b862-643933376263/WhatsApp_Image_2020-.png"></div></li><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild6236-3762-4235-a336-663533316633/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__1" 
+style="background-image: url('https://thb.tildacdn.com/tild6236-3762-4235-a336-663533316633/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild6236-3762-4235-a336-663533316633/WhatsApp_Image_2020-.png"></div></li><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild6232-3663-4133-b533-633363353939/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__2" 
+style="background-image: url('https://thb.tildacdn.com/tild6232-3663-4133-b533-633363353939/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild6232-3663-4133-b533-633363353939/WhatsApp_Image_2020-.png"></div></li><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild6661-3037-4033-b138-616363303035/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__3" 
+style="background-image: url('https://thb.tildacdn.com/tild6661-3037-4033-b138-616363303035/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild6661-3037-4033-b138-616363303035/WhatsApp_Image_2020-.png"></div></li><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild3830-3632-4566-b438-373366396138/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__4" 
+style="background-image: url('https://thb.tildacdn.com/tild3830-3632-4566-b438-373366396138/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild3830-3632-4566-b438-373366396138/WhatsApp_Image_2020-.png"></div></li><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild3836-6366-4633-a632-653332636135/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__5" 
+style="background-image: url('https://thb.tildacdn.com/tild3836-6366-4633-a632-653332636135/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild3836-6366-4633-a632-653332636135/WhatsApp_Image_2020-.png"></div></li><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild3364-3866-4061-a336-383965323261/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__6" 
+style="background-image: url('https://thb.tildacdn.com/tild3364-3866-4061-a336-383965323261/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild3364-3866-4061-a336-383965323261/WhatsApp_Image_2020-.png"></div></li><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild3438-6630-4135-b765-616264623138/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__7" 
+style="background-image: url('https://thb.tildacdn.com/tild3438-6630-4135-b765-616264623138/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild3438-6630-4135-b765-616264623138/WhatsApp_Image_2020-.png"></div></li><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild3036-3361-4239-b938-383066656533/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__8" 
+style="background-image: url('https://thb.tildacdn.com/tild3036-3361-4239-b938-383066656533/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild3036-3361-4239-b938-383066656533/WhatsApp_Image_2020-.png"></div></li><li class="t418__item t-width t-width_12" itemscope itemtype="http://schema.org/ImageObject"><div class="t418__img t-bgimg" data-original="https://static.tildacdn.com/tild6164-3631-4363-b766-376333613332/WhatsApp_Image_2020-.png" 
+bgimgfield="gi_img__9" 
+style="background-image: url('https://thb.tildacdn.com/tild6164-3631-4363-b766-376333613332/-/resizeb/20x/WhatsApp_Image_2020-.png');"
+><meta itemprop="image" content="https://static.tildacdn.com/tild6164-3631-4363-b766-376333613332/WhatsApp_Image_2020-.png"></div></li></ul></div></div></div><div class="t418__next t418__control"></div><div class="t418__previous t418__control"></div></div></div><script>t_onReady(function() {
+t_onFuncLoad('t418_init', function() {
+t418_init('236999625');
+});
+});</script></div><div id="rec236999626" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-record-type="30" ><!-- T015 --><div class="t015"><div class="t-container t-align_center"><div class="t-col t-col_10 t-prefix_1"><div class="t015__title t-title t-title_lg" field="title"><div style="font-size:42px;" data-customstyle="yes">Инсайты участников предыдущего курса</div></div> </div></div></div><style> #rec236999626 .t015__uptitle { text-transform: uppercase; }</style></div><div id="rec236999627" class="r t-rec t-rec_pt_75 t-rec_pb_45" style="padding-top:75px;padding-bottom:45px; " data-animationappear="off" data-record-type="604" ><!-- t604 --><div class="t604"><div class="t-slds" style="visibility: hidden;"><div class="t-container t-slds__main"><ul class="t-slds__arrow_container t-slds__arrow-nearpic"><li class="t-slds__arrow_wrapper t-slds__arrow_wrapper-left" data-slide-direction="left"><button 
+type="button" 
+class="t-slds__arrow t-slds__arrow-left " 
+aria-controls="carousel_236999627" 
+aria-disabled="false" 
+aria-label="Предыдущий слайд"
+><div class="t-slds__arrow_body t-slds__arrow_body-left" style="width: 13px;"><svg role="presentation" focusable="false" style="display: block" viewBox="0 0 13.3 25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><polyline
+fill="none" 
+stroke="#222"
+stroke-linejoin="butt" 
+stroke-linecap="butt"
+stroke-width="1" 
+points="0.5,0.5 12.5,12.5 0.5,24.5" 
+/></svg></div></button></li><li class="t-slds__arrow_wrapper t-slds__arrow_wrapper-right" data-slide-direction="right"><button 
+type="button" 
+class="t-slds__arrow t-slds__arrow-right " 
+aria-controls="carousel_236999627" 
+aria-disabled="false" 
+aria-label="Следующий слайд"
+><div class="t-slds__arrow_body t-slds__arrow_body-right" style="width: 13px;"><svg role="presentation" focusable="false" style="display: block" viewBox="0 0 13.3 25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><polyline
+fill="none" 
+stroke="#222"
+stroke-linejoin="butt" 
+stroke-linecap="butt"
+stroke-width="1" 
+points="0.5,0.5 12.5,12.5 0.5,24.5" 
+/></svg></div></button></li> </ul><div class="t-slds__container t-width t-margin_auto"><div class="t-slds__items-wrapper t-slds_animated-fast t-slds__witharrows" 
+id="carousel_236999627" data-slider-transition="300" data-slider-with-cycle="true" data-slider-correct-height="false" data-auto-correct-mobile-width="false" data-slider-arrows-nearpic="yes" 
+aria-roledescription="carousel" 
+aria-live="off"
+><div class="t-slds__item t-slds__item_active" data-slide-index="1" 
+role="group" 
+aria-roledescription="slide" 
+aria-hidden="false" 
+aria-label="1 из 6"
+><div class="t-width t-width_12 t-margin_auto" itemscope itemtype="http://schema.org/ImageObject"><div class="t-slds__wrapper t-align_center"><meta itemprop="image" content="https://static.tildacdn.com/tild6131-6534-4663-a137-346562366466/1.png"><div class="t604__imgwrapper" bgimgfield="gi_img__0"><div class="t-slds__bgimg t-slds__bgimg-contain t-bgimg" data-original="https://static.tildacdn.com/tild6131-6534-4663-a137-346562366466/1.png"
+style="background-image: url('https://thb.tildacdn.com/tild6131-6534-4663-a137-346562366466/-/resizeb/20x/1.png');"
+></div><div class="t604__separator" data-slider-image-width="1160" data-slider-image-height="230"></div></div></div></div></div><div class="t-slds__item" data-slide-index="2" 
+role="group" 
+aria-roledescription="slide" 
+aria-hidden="false" 
+aria-label="2 из 6"
+><div class="t-width t-width_12 t-margin_auto" itemscope itemtype="http://schema.org/ImageObject"><div class="t-slds__wrapper t-align_center"><meta itemprop="image" content="https://static.tildacdn.com/tild3234-3162-4361-b337-656634666138/2.png"><div class="t604__imgwrapper" bgimgfield="gi_img__1"><div class="t-slds__bgimg t-slds__bgimg-contain t-bgimg" data-original="https://static.tildacdn.com/tild3234-3162-4361-b337-656634666138/2.png"
+style="background-image: url('https://thb.tildacdn.com/tild3234-3162-4361-b337-656634666138/-/resizeb/20x/2.png');"
+></div><div class="t604__separator" data-slider-image-width="1160" data-slider-image-height="230"></div></div></div></div></div><div class="t-slds__item" data-slide-index="3" 
+role="group" 
+aria-roledescription="slide" 
+aria-hidden="false" 
+aria-label="3 из 6"
+><div class="t-width t-width_12 t-margin_auto" itemscope itemtype="http://schema.org/ImageObject"><div class="t-slds__wrapper t-align_center"><meta itemprop="image" content="https://static.tildacdn.com/tild3838-3065-4238-b066-383661353430/4.png"><div class="t604__imgwrapper" bgimgfield="gi_img__2"><div class="t-slds__bgimg t-slds__bgimg-contain t-bgimg" data-original="https://static.tildacdn.com/tild3838-3065-4238-b066-383661353430/4.png"
+style="background-image: url('https://thb.tildacdn.com/tild3838-3065-4238-b066-383661353430/-/resizeb/20x/4.png');"
+></div><div class="t604__separator" data-slider-image-width="1160" data-slider-image-height="230"></div></div></div></div></div><div class="t-slds__item" data-slide-index="4" 
+role="group" 
+aria-roledescription="slide" 
+aria-hidden="false" 
+aria-label="4 из 6"
+><div class="t-width t-width_12 t-margin_auto" itemscope itemtype="http://schema.org/ImageObject"><div class="t-slds__wrapper t-align_center"><meta itemprop="image" content="https://static.tildacdn.com/tild6637-3330-4032-b038-623832626266/5.png"><div class="t604__imgwrapper" bgimgfield="gi_img__3"><div class="t-slds__bgimg t-slds__bgimg-contain t-bgimg" data-original="https://static.tildacdn.com/tild6637-3330-4032-b038-623832626266/5.png"
+style="background-image: url('https://thb.tildacdn.com/tild6637-3330-4032-b038-623832626266/-/resizeb/20x/5.png');"
+></div><div class="t604__separator" data-slider-image-width="1160" data-slider-image-height="230"></div></div></div></div></div><div class="t-slds__item" data-slide-index="5" 
+role="group" 
+aria-roledescription="slide" 
+aria-hidden="false" 
+aria-label="5 из 6"
+><div class="t-width t-width_12 t-margin_auto" itemscope itemtype="http://schema.org/ImageObject"><div class="t-slds__wrapper t-align_center"><meta itemprop="image" content="https://static.tildacdn.com/tild3631-3866-4236-b435-373131383331/6.png"><div class="t604__imgwrapper" bgimgfield="gi_img__4"><div class="t-slds__bgimg t-slds__bgimg-contain t-bgimg" data-original="https://static.tildacdn.com/tild3631-3866-4236-b435-373131383331/6.png"
+style="background-image: url('https://thb.tildacdn.com/tild3631-3866-4236-b435-373131383331/-/resizeb/20x/6.png');"
+></div><div class="t604__separator" data-slider-image-width="1160" data-slider-image-height="230"></div></div></div></div></div><div class="t-slds__item" data-slide-index="6" 
+role="group" 
+aria-roledescription="slide" 
+aria-hidden="false" 
+aria-label="6 из 6"
+><div class="t-width t-width_12 t-margin_auto" itemscope itemtype="http://schema.org/ImageObject"><div class="t-slds__wrapper t-align_center"><meta itemprop="image" content="https://static.tildacdn.com/tild6337-3931-4930-b764-383739373331/7.png"><div class="t604__imgwrapper" bgimgfield="gi_img__5"><div class="t-slds__bgimg t-slds__bgimg-contain t-bgimg" data-original="https://static.tildacdn.com/tild6337-3931-4930-b764-383739373331/7.png"
+style="background-image: url('https://thb.tildacdn.com/tild6337-3931-4930-b764-383739373331/-/resizeb/20x/7.png');"
+></div><div class="t604__separator" data-slider-image-width="1160" data-slider-image-height="230"></div></div></div></div></div></div></div><div class="t-slds__caption__container"></div></div></div></div><script>t_onReady(function() {
+t_onFuncLoad('t_sldsInit', function() {
+t_sldsInit('236999627');
+});
+t_onFuncLoad('t604_init', function () {
+t604_init('236999627');
+});
+t_onFuncLoad('t_slds_UpdateSliderHeight', function () {
+t_slds_UpdateSliderHeight('236999627');
+});
+t_onFuncLoad('t604__UpdateSliderArrowsHeight', function () {
+t604__UpdateSliderArrowsHeight('236999627');
+});
+});</script><style>#rec236999627 .t-slds__bullet_active .t-slds__bullet_body {
+background-color: #222 !important;
+}
+#rec236999627 .t-slds__bullet:hover .t-slds__bullet_body {
+background-color: #222 !important;
+}</style></div><div id="rec236999639" class="r t-rec t-rec_pt_150 t-rec_pb_120" style="padding-top:150px;padding-bottom:120px; " data-animationappear="off" data-record-type="849" ><!-- t849--><div class="t849"><div class="t-section__container t-container"><div class="t-col t-col_12"><div class="t-section__topwrapper t-align_center"><div class="t-section__title t-title t-title_xs" field="btitle"><div style="text-align:center;" data-customstyle="yes">Часто задаваемые вопросы (FAQ)</div></div> </div></div></div><div class="t-container"><div class="t-item t-col t-col_10 t-prefix_2"><div class="t849__accordion" data-accordion="false"><div class="t849__wrapper"><div class="t849__header " style="border-top: 1px solid #eee;"><button type="button" 
+class="t849__trigger-button " 
+aria-controls="accordion1_236999639" 
+aria-expanded="false"
+style="padding-top:30px;padding-bottom:30px;" ><span class="t849__title t-name t-name_xl" field="li_title__1531218535874">Как будет строиться обучение? <br /></span><svg class="t849__icon" role="presentation" focusable="false" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" stroke-width="0" /><g class="t849__lines" stroke-width="2px" fill="none"><path d="M9 20H31" /><path d="M20 9V31" /></g></svg></button></div><div class="t849__content" 
+id="accordion1_236999639"
+hidden ><div class="t849__textwrapper"><div class="t849__text t-descr t-descr_sm" field="li_descr__1531218535874"><ul> <li>Обучение будет проводиться на платформе Геткурса.<br /></li><li>Все встречи и лекционный материал представлен в записи. <br /></li><li>Ведущий - автор курса Анатолий Баляев.<br /></li><li>Продолжительность курса ориентировочно рассчитана на 10 недель. Однако, пройти курс можно в своем темпе: быстрее или медленнее.<br />Первая лекция - общее знакомство с материалом курса, вводная информация о струнной метафоре в спиральной динамике (СД).<br /></li><li>Каждая из последующих лекций знакомит вас с теоретическим материалом по каждой из струн СД.<br /></li><li>После каждой лекции вы выполните домашние задания, которые дают возможность более углубленно прочувствовать изучаемый материал</li> </ul></div></div></div></div></div></div><div class="t-item t-col t-col_10 t-prefix_2"><div class="t849__accordion" data-accordion="false"><div class="t849__wrapper"><div class="t849__header " style="border-top: 1px solid #eee;"><button type="button" 
+class="t849__trigger-button " 
+aria-controls="accordion2_236999639" 
+aria-expanded="false"
+style="padding-top:30px;padding-bottom:30px;" ><span class="t849__title t-name t-name_xl" field="li_title__1531218625139">Какова структура практических упражнений? <br /></span><svg class="t849__icon" role="presentation" focusable="false" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" stroke-width="0" /><g class="t849__lines" stroke-width="2px" fill="none"><path d="M9 20H31" /><path d="M20 9V31" /></g></svg></button></div><div class="t849__content" 
+id="accordion2_236999639"
+hidden ><div class="t849__textwrapper"><div class="t849__text t-descr t-descr_sm" field="li_descr__1531218625139"><ul> <li>Задания выстраиваются в соответствии с ценностями каждой из струн модели СД согласно авторской методике по принципу вдох - выдох: 2 практических заданий на личное развитие и 2 задания на организационное развитие, развитие бизнеса или своего дела.<br /></li><li>Задания имеют разную трудоемкость, и по времени могут занимать до 30 мин каждое. Поэтому длительность практической работы по каждой струне СД может занять от 1 до 2 часов вашего времени.</li> </ul></div></div></div></div></div></div><div class="t-item t-col t-col_10 t-prefix_2"><div class="t849__accordion" data-accordion="false"><div class="t849__wrapper"><div class="t849__header " style="border-top: 1px solid #eee;"><button type="button" 
+class="t849__trigger-button " 
+aria-controls="accordion3_236999639" 
+aria-expanded="false"
+style="padding-top:30px;padding-bottom:30px;" ><span class="t849__title t-name t-name_xl" field="li_title__1602593236009">Выдается ли сертификат по окончании курса?</span><svg class="t849__icon" role="presentation" focusable="false" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" r="20" stroke-width="0" /><g class="t849__lines" stroke-width="2px" fill="none"><path d="M9 20H31" /><path d="M20 9V31" /></g></svg></button></div><div class="t849__content" 
+id="accordion3_236999639"
+hidden ><div class="t849__textwrapper"><div class="t849__text t-descr t-descr_sm" field="li_descr__1602593236009">После завершения лекционного курса "Интегральная спиральная динамика. Уровень 1" каждый участник, посетивший все лекции и выполнивший все домашние задания, получает сертификат участия, который констатирует прохождение настоящего курса в объеме теоретической части.Для того, чтобы получить сертификат участия, вам необходимо выполнить все домашние задания и проработать все материалы, предусмотренные настоящим курсом, а также направить заявку на получение сертификата ведущему администратору курса Иванову Сергею по адресу <a href="mailto:sergivanov@humanemergence.ru" style="noopener noreferrer">sergivanov@humanemergence.ru</a> с указанием вашей фамилии и имени в английской транскрипции. (edited)</div></div></div></div></div></div></div></div><style>#rec236999639 .t849__icon {stroke: #ff7b00;}@media (hover:hover) {#rec236999639 .t849__trigger-button:hover .t849__icon {fill: #ff7b00;stroke: #ffffff;}}#rec236999639 .t849__trigger-button:focus-visible .t849__icon {fill: #ff7b00;stroke: #ffffff;}</style><script type="text/javascript">t_onReady(function () {
+t_onFuncLoad('t849_init', function () {
+t849_init('236999639');
+});
+});</script></div><div id="rec236999633" class="r t-rec t-rec_pt_90 t-rec_pb_0" style="padding-top:90px;padding-bottom:0px; " data-animationappear="off" data-record-type="592" ><!-- T592 --><style>@media (hover: hover), (min-width: 0\0) {#rec236999633 .t-btn:not(.t-animate_no-hover):hover {color: #ff7b00 !important;}#rec236999633 .t-btn:not(.t-animate_no-hover):focus-visible {color: #ff7b00 !important;}#rec236999633 .t-btn:not(.t-animate_no-hover) {transition-property: background-color, color, border-color, box-shadow;transition-duration: 0.2s;transition-timing-function: ease-in-out;}#rec236999633 .t-btntext:not(.t-animate_no-hover):hover {color: #ff7b00 !important;}#rec236999633 .t-btntext:not(.t-animate_no-hover):focus-visible {color: #ff7b00 !important;}}</style><div class="t592"><div class="t-section__container t-container"><div class="t-col t-col_12"><div class="t-section__topwrapper t-align_center"><div class="t-section__title t-title t-title_xs" field="btitle">Вариант участия<br /></div> </div></div></div><div class="t-container t592__withfeatured"><div class="t592__col t-col t592__col_1 "><div class="t592__content t-align_center" style="background-color: #ffffff;border-color: #c2c2c2;border-radius: 30px;box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.30);"><div class="t592__content-head"><div class="t592__price t592__price_block t-heading t-heading_md" style="color:#18b7cd;font-size:20px;" field="price">25 000 руб.</div> <div class="t592__descr t-descr t-descr_xs t-margin_auto" style="font-size:18px;font-weight:300;" field="descr"><div style="text-align:left;" data-customstyle="yes"><ul><li>Доступ в учебное пространство</li><li>Доступ к 13 видео-записям базовой программы на 12 месяцев</li><li>36 практических упражнений</li><li>Сертификат участия</li><li>При покупке полного курса будут учтена стоимость этого курса</li></ul></div></div> </div><div class="t592__content-foot"><a href="#popup:embedcode1" target="" class="t592__btn t-btn t-btn_sm" style="color:#ffffff;border:3px solid #ff7b00;background-color:#ff7b00;border-radius:30px; -moz-border-radius:30px; -webkit-border-radius:30px;">Эволюционировать</a> </div></div></div></div></div><style type="text/css">#rec236999633 .t592__featured .t592__content {
+border-width: 5 !important; border-color: #ff7b00 !important; box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.50) !important; }</style></div><div id="rec238267964" class="r t-rec t-rec_pt_0 t-rec_pb_60" style="padding-top:0px;padding-bottom:60px; " data-record-type="106" ><!-- T004 --><div class="t004"><div class="t-container "><div class="t-col t-col_10 t-prefix_2"><div field="text" class="t-text t-text_md "><div style="font-size:28px;text-align:left;" data-customstyle="yes"><br /><br /><strong></strong><span style="color: rgb(255, 123, 0);"><strong>ГАРАНТИРУЕМ</strong>,</span> <span style="color: rgb(0, 0, 0);">вы можете остановить обучение в любой момент и</span><br /><strong><span data-redactor-tag="span" style="color: rgb(255, 123, 0);">вернуть средства за не пройденный объем курса</span></strong><strong></strong><br /></div></div></div></div></div></div><div id="rec236999643" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-record-type="544" ><!-- T544 --><div style="width: 0; height: 0; overflow: hidden;"><div class="t544__sizer t-col t-col_6" data-auto-correct-mobile-width="false" style="height:800px;"></div></div><div class="t544"><div class="t-container"><div class="t544__top t544__col t-col t-col_6 "><div class="t544__blockimg t-bgimg" data-original="https://static.tildacdn.com/tild3663-3834-4361-b263-616162626266/Image1234.png" 
+bgimgfield="img" 
+style="background-image:url('https://thb.tildacdn.com/tild3663-3834-4361-b263-616162626266/-/resizeb/20x/Image1234.png'); height:800px;"
+itemscope itemtype="http://schema.org/ImageObject"><meta itemprop="image" content="https://static.tildacdn.com/tild3663-3834-4361-b263-616162626266/Image1234.png"></div></div><div class="t544__col t-col t-col_3 "><div class="t544__textwrapper t-align_left" style="height:800px;"><div class="t544__content t-valign_middle"><div class="t544__title t-heading t-heading_xs " field="title">Остались вопросы?<br /><br />С радостью отвечу <br /><br /></div><div class="t544__line " style=""></div><div class="t544__text t-text t-text_sm " field="text"><div style="font-size:30px;" data-customstyle="yes"><strong>Ольга Назарова</strong><br />+79774585328<br /><a href="http://integralinstitute.ru/g/3860597047/e6fb9430?v=nUcuU2YuV2ZyVWbl5WYtVHaAF2Zs9mOvRHbpFWb" style="noopener noreferrer">olga@humanemergence.ru</a><br /><br /></div></div></div></div></div></div></div><script>t_onReady(function () {
+t_onFuncLoad('t544_setHeight', function () {
+window.addEventListener('resize', t_throttle(function () {
+if (typeof window.noAdaptive != 'undefined' && window.noAdaptive == true && window.isMobile) return;
+t544_setHeight('236999643');
+}));
+t544_setHeight('236999643');
+});
+var rec = document.querySelector('#rec236999643');
+if (!rec) return;
+var wrapper = rec.querySelector('.t544');
+if (wrapper) {
+wrapper.addEventListener('displayChanged', function () {
+t544_setHeight('236999643');
+});
+}
+}); </script></div><div id="rec236999646" class="r t-rec t-rec_pt_0 t-rec_pb_0" style="padding-top:0px;padding-bottom:0px; " data-animationappear="off" data-record-type="465" ><!-- T465 --><style>#rec236999646 .t465 .t-sociallinks__item {
+height:160px;
+}
+#rec236999646 .t465 .t-sociallinks__item a {
+height:160px !important;
+}</style><div class="t465"><div class="t-container__100 t465__container"><div class="t-sociallinks"><ul role="list" class="t-sociallinks__wrapper" aria-label="Social media links"><!-- new soclinks --><li class="t-sociallinks__item t-sociallinks__item_facebook"><a href="https://www.facebook.com/groups/rusdynamics" target="_blank" rel="nofollow" aria-label="facebook" style="width: 50px; height: 50px;"><svg class="t-sociallinks__svg" role="presentation" width=50px height=50px viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M43.3077 14.1204C46.4333 11.1506 50.8581 10.1412 55.0516 10.0244C59.4777 9.98539 63.9037 10.0049 68.3285 10.0049C68.348 14.683 68.348 19.3416 68.3285 24.0197C65.4757 24.0197 62.6021 24.0197 59.7492 24.0197C57.9435 23.9028 56.0805 25.2811 55.7505 27.0868C55.7116 30.2125 55.7311 33.3369 55.7311 36.4625C59.9233 36.482 64.1168 36.4625 68.3091 36.482C67.9986 41.0042 67.436 45.5082 66.7761 49.9732C63.0684 50.0122 59.3608 49.9732 55.6531 49.9927C55.6142 63.3281 55.6726 76.6439 55.6336 89.9805C50.1203 90 44.6276 89.961 39.1142 90C39.0168 76.6646 39.1142 63.3293 39.0558 49.9927C36.377 49.9732 33.6788 50.0122 31 49.9732C31.0195 45.4887 31 41.0054 31 36.5404C33.6788 36.5015 36.377 36.5404 39.0558 36.521C39.1337 32.1728 38.9778 27.8052 39.1337 23.4571C39.4259 19.9833 40.7263 16.5082 43.3077 14.1204Z" fill="#fff"/></svg></a></li><li class="t-sociallinks__item t-sociallinks__item_telegram"><a href="https://t.me/spiraldynamicsrussia" target="_blank" rel="nofollow" aria-label="telegram" style="width: 50px; height: 50px;"><svg class="t-sociallinks__svg" role="presentation" width=50px height=50px viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M83.1797 17.5886C83.1797 17.5886 90.5802 14.7028 89.9635 21.711C89.758 24.5968 87.9079 34.6968 86.4688 45.6214L81.5351 77.9827C81.5351 77.9827 81.124 82.7235 77.4237 83.548C73.7233 84.3724 68.173 80.6623 67.145 79.8378C66.3227 79.2195 51.7273 69.9438 46.5878 65.4092C45.1488 64.1724 43.5042 61.6989 46.7934 58.8132L68.3785 38.201C70.8454 35.7274 73.3122 29.956 63.0336 36.9642L34.2535 56.5459C34.2535 56.5459 30.9644 58.6071 24.7973 56.752L11.4351 52.6295C11.4351 52.6295 6.50135 49.5377 14.9298 46.4457C35.4871 36.7579 60.7724 26.864 83.1797 17.5886Z" fill="#fff"/></svg></a></li><!-- /new soclinks --></ul></div></div></div></div><div id="rec236999647" class="r t-rec" style="background-color:#18b7cd; " data-animationappear="off" data-record-type="345" data-bg-color="#18b7cd"><!-- T345 --><div class="t345" id="footer_236999647"><div class="t345-wrapper" style="border-top: 1px solid;border-top-color: #18b7cd;"><div class="t345-container t-container"><div class="t345-col t-col t-col_11"><div class="t345-content" style="height:100px"><div class="t345-text__wrapper"><div class="t345-text t-descr t-descr_xxs" ><div style="text-align:center;" data-customstyle="yes"><strong></strong>ИП Баляев Анатолий Николаевич ИНН 526318013432 . <a href="#popup:policy" style=""><span style="color: rgb(0, 0, 0);">Политика конфиденциальности</span></a><span style="color: rgb(0, 0, 0);">.</span> Все права защищены. © Анатолий Баляев 2008-2020</div></div></div><div class="t345-socials"></div></div></div></div></div></div><style>#rec236999647 .t345-text {
+color: #ffffff;
+}</style><script>function checkSize_236999647(){
+var rec = document.querySelector('#footer_236999647');
+if (!rec) return;
+var textContentEl = rec.querySelector('.t345-text');
+var iconsContentEl = rec.querySelector('.t345-socials');
+if (!textContentEl || !iconsContentEl) return;
+var contentWidth = textContentEl.offsetWidth + iconsContentEl.offsetWidth;
+var container = rec.querySelector('.t345-container');
+var containerWidth = container.offsetWidth - 30;
+if (contentWidth > containerWidth && containerWidth > 0) {
+container.classList.add('t345-socials_block');
+}
+else {
+container.classList.remove('t345-socials_block');
+}
+}
+t_onReady(function() {
+t_onFuncLoad('checkSize_236999647', function(){
+checkSize_236999647();
+window.addEventListener('resize', t_throttle(function(){checkSize_236999647();}));
+if (typeof jQuery !== 'undefined') {
+$('#rec236999647').bind('displayChanged', function () {
+checkSize_236999647();
+});
+} else {
+var rec = document.querySelector('#rec236999647');
+if (!rec) return;
+rec.addEventListener('displayChanged', function () {
+checkSize_236999647();
+});
+}
+});
+});</script></div><div id="rec236999648" class="r t-rec" style=" " data-animationappear="off" data-record-type="131" ><!-- T123 --><div class="t123" ><div class="t-container_100 "><div class="t-width t-width_100 ">
+
+			<form action="https://money.yandex.ru/eshop.xml" method="post">
+			 
+			
+</div> </div></div></div><div id="rec236999649" class="r t-rec" style=" " data-animationappear="off" data-record-type="868" ><!-- t868 --><div class="t868"><div
+class="t-popup" data-tooltip-hook="#popup:embedcode4"
+role="dialog"
+aria-modal="true"
+tabindex="-1"
+><div class="t-popup__close t-popup__block-close"><button
+type="button"
+class="t-popup__close-wrapper t-popup__block-close-button"
+aria-label="Закрыть диалоговое окно"
+><svg role="presentation" class="t-popup__close-icon" width="23px" height="23px" viewBox="0 0 23 23" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="#fff" fill-rule="evenodd"><rect transform="translate(11.313708, 11.313708) rotate(-45.000000) translate(-11.313708, -11.313708) " x="10.3137085" y="-3.6862915" width="2" height="30"></rect><rect transform="translate(11.313708, 11.313708) rotate(-315.000000) translate(-11.313708, -11.313708) " x="10.3137085" y="-3.6862915" width="2" height="30"></rect></g></svg></button></div><div class="t-popup__container t-width t-width_10" ><div class="t868__code-wrap">
+
+    			<script id="ad6e9b7826934077c39611d4eb7f2ba108db61be" src="https://integralinstitute.ru/pl/lite/widget/script?id=195350"></script>
+    			    			
+</div></div></div></div><script>t_onReady(function () {
+setTimeout(function () {
+t_onFuncLoad('t868_initPopup', function () {
+t868_initPopup('236999649');
+});
+}, 500);
+});</script></div><div id="rec236999652" class="r t-rec" style=" " data-animationappear="off" data-record-type="868" ><!-- t868 --><div class="t868"><div
+class="t-popup" data-tooltip-hook="#popup:embedcode1"
+role="dialog"
+aria-modal="true"
+tabindex="-1"
+><div class="t-popup__close t-popup__block-close"><button
+type="button"
+class="t-popup__close-wrapper t-popup__block-close-button"
+aria-label="Закрыть диалоговое окно"
+><svg role="presentation" class="t-popup__close-icon" width="23px" height="23px" viewBox="0 0 23 23" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="#fff" fill-rule="evenodd"><rect transform="translate(11.313708, 11.313708) rotate(-45.000000) translate(-11.313708, -11.313708) " x="10.3137085" y="-3.6862915" width="2" height="30"></rect><rect transform="translate(11.313708, 11.313708) rotate(-315.000000) translate(-11.313708, -11.313708) " x="10.3137085" y="-3.6862915" width="2" height="30"></rect></g></svg></button></div><div class="t-popup__container t-width t-width_10" ><div class="t868__code-wrap">
+
+    			<script id="7e126970211f423f5355ffc203530697a24bd2d4" src="https://integralinstitute.ru/pl/lite/widget/script?id=270384"></script>
+    			    			
+</div></div></div></div><script>t_onReady(function () {
+setTimeout(function () {
+t_onFuncLoad('t868_initPopup', function () {
+t868_initPopup('236999652');
+});
+}, 500);
+});</script></div><div id="rec236999653" class="r t-rec" style=" " data-record-type="390" ><div class="t390"><div
+class="t-popup" data-tooltip-hook="#popup:policy"
+role="dialog"
+aria-modal="true"
+tabindex="-1"
+aria-label=" Политика в отношении обработки персональных данных " ><div class="t-popup__close t-popup__block-close"><button
+type="button"
+class="t-popup__close-wrapper t-popup__block-close-button"
+aria-label="Закрыть диалоговое окно"
+><svg role="presentation" class="t-popup__close-icon" width="23px" height="23px" viewBox="0 0 23 23" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="#fff" fill-rule="evenodd"><rect transform="translate(11.313708, 11.313708) rotate(-45.000000) translate(-11.313708, -11.313708) " x="10.3137085" y="-3.6862915" width="2" height="30"></rect><rect transform="translate(11.313708, 11.313708) rotate(-315.000000) translate(-11.313708, -11.313708) " x="10.3137085" y="-3.6862915" width="2" height="30"></rect></g></svg></button></div><div class="t-popup__container t-width t-width_12" style="background-color:#fbfbf9;"><div class="t390__wrapper t-align_left"><div class="t390__title t-heading t-heading_lg" id="popuptitle_236999653"><strong></strong><strong>Политика в отношении обработки персональных данных</strong></div><div class="t390__descr t-descr t-descr_xs">1. Общие положения <br /><br />Настоящая политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006. №152-ФЗ «О персональных данных» и определяет порядок обработки персональных данных и меры по обеспечению безопасности персональных данных ИП Баляев Анатолий Николаевич (далее – Оператор). <br /><br /> <ol> <li> Оператор ставит своей важнейшей целью и условием осуществления своей деятельности соблюдение прав и свобод человека и гражданина при обработке его персональных данных, в том числе защиты прав на неприкосновенность частной жизни, личную и семейную тайну. </li> <li> Настоящая политика Оператора в отношении обработки персональных данных (далее – Политика) применяется ко всей информации, которую Оператор может получить о посетителях веб-сайта http://balyaev.ru. </li> </ol> <br /><br /> 2. Основные понятия, используемые в Политике <br /><br /><ol><li>Автоматизированная обработка персональных данных – обработка персональных данных с помощью средств вычислительной техники; </li> <li> Блокирование персональных данных – временное прекращение обработки персональных данных (за исключением случаев, если обработка необходима для уточнения персональных данных); </li> <li> Веб-сайт – совокупность графических и информационных материалов, а также программ для ЭВМ и баз данных, обеспечивающих их доступность в сети интернет по сетевому адресу http://balyaev.ru; </li> <li> Информационная система персональных данных — совокупность содержащихся в базах данных персональных данных, и обеспечивающих их обработку информационных технологий и технических средств; </li> <li> Обезличивание персональных данных — действия, в результате которых невозможно определить без использования дополнительной информации принадлежность персональных данных конкретному Пользователю или иному субъекту персональных данных; </li> <li> Обработка персональных данных – любое действие (операция) или совокупность действий (операций), совершаемых с использованием средств автоматизации или без использования таких средств с персональными данными, включая сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение персональных данных; </li> <li> Оператор – государственный орган, муниципальный орган, юридическое или физическое лицо, самостоятельно или совместно с другими лицами организующие и (или) осуществляющие обработку персональных данных, а также определяющие цели обработки персональных данных, состав персональных данных, подлежащих обработке, действия (операции), совершаемые с персональными данными; </li> <li> Персональные данные – любая информация, относящаяся прямо или косвенно к определенному или определяемому Пользователю веб-сайта http://balyaev.ru; </li> <li> Пользователь – любой посетитель веб-сайта http://balyaev.ru; </li> <li> Предоставление персональных данных – действия, направленные на раскрытие персональных данных определенному лицу или определенному кругу лиц; </li> <li> Распространение персональных данных – любые действия, направленные на раскрытие персональных данных неопределенному кругу лиц (передача персональных данных) или на ознакомление с персональными данными неограниченного круга лиц, в том числе обнародование персональных данных в средствах массовой информации, размещение в информационно-телекоммуникационных сетях или предоставление доступа к персональным данным каким-либо иным способом; </li> <li> Трансграничная передача персональных данных – передача персональных данных на территорию иностранного государства органу власти иностранного государства, иностранному физическому или иностранному юридическому лицу; </li> <li> Уничтожение персональных данных – любые действия, в результате которых персональные данные уничтожаются безвозвратно с невозможностью дальнейшего восстановления содержания персональных данных в информационной системе персональных данных и (или) результате которых уничтожаются материальные носители персональных данных. </li> </ol> <br /> 3. Оператор может обрабатывать следующие персональные данные Пользователя <br /><br /><ol><li>Фамилия, имя, отчество; </li> <li> Электронный адрес; </li> <li> Номера телефонов; </li> <li> Также на сайте происходит сбор и обработка обезличенных данных о посетителях (в т.ч. файлов «cookie») с помощью сервисов интернет-статистики (Яндекс Метрика и Гугл Аналитика и других). </li> <li> Вышеперечисленные данные далее по тексту Политики объединены общим понятием Персональные данные. </li> </ol> <br />4. Цели обработки персональных данных <br /><br /><ol><li>Цель обработки персональных данных Пользователя — информирование Пользователя посредством отправки электронных писем. </li> <li> Также Оператор имеет право направлять Пользователю уведомления о новых продуктах и услугах, специальных предложениях и различных событиях. Пользователь всегда может отказаться от получения информационных сообщений, направив Оператору письмо на адрес электронной почты info@balyaev.ru с пометкой «Отказ от уведомлениях о новых продуктах и услугах и специальных предложениях». </li> <li> Обезличенные данные Пользователей, собираемые с помощью сервисов интернет-статистики, служат для сбора информации о действиях Пользователей на сайте, улучшения качества сайта и его содержания. </li> </ol> <br /> 5. Правовые основания обработки персональных данных <br /><br /> <ol> <li> Оператор обрабатывает персональные данные Пользователя только в случае их заполнения и/или отправки Пользователем самостоятельно через специальные формы, расположенные на сайте http://balyaev.ru. Заполняя соответствующие формы и/или отправляя свои персональные данные Оператору, Пользователь выражает свое согласие с данной Политикой. </li> <li> Оператор обрабатывает обезличенные данные о Пользователе в случае, если это разрешено в настройках браузера Пользователя (включено сохранение файлов «cookie» и использование технологии JavaScript). </li> </ol> <br /> 6. Порядок сбора, хранения, передачи и других видов обработки персональных данных <br /><br />Безопасность персональных данных, которые обрабатываются Оператором, обеспечивается путем реализации правовых, организационных и технических мер, необходимых для выполнения в полном объеме требований действующего законодательства в области защиты персональных данных. <br /><br /> <ol> <li> Оператор обеспечивает сохранность персональных данных и принимает все возможные меры, исключающие доступ к персональным данным неуполномоченных лиц. </li> <li> Персональные данные Пользователя никогда, ни при каких условиях не будут переданы третьим лицам, за исключением случаев, связанных с исполнением действующего законодательства. </li> <li> В случае выявления неточностей в персональных данных, Пользователь может актуализировать их самостоятельно, путем направления Оператору уведомление на адрес электронной почты Оператора info@balyaev.ru с пометкой «Актуализация персональных данных». </li> <li> Срок обработки персональных данных является неограниченным. Пользователь может в любой момент отозвать свое согласие на обработку персональных данных, направив Оператору уведомление посредством электронной почты на электронный адрес Оператора info@balyaev.ru с пометкой «Отзыв согласия на обработку персональных данных». </li> </ol> <br /> 7. Трансграничная передача персональных данных <br /><br /><ol><li>Оператор до начала осуществления трансграничной передачи персональных данных обязан убедиться в том, что иностранным государством, на территорию которого предполагается осуществлять передачу персональных данных, обеспечивается надежная защита прав субъектов персональных данных. </li> <li> Трансграничная передача персональных данных на территории иностранных государств, не отвечающих вышеуказанным требованиям, может осуществляться только в случае наличия согласия в письменной форме субъекта персональных данных на трансграничную передачу его персональных данных и/или исполнения договора, стороной которого является субъект персональных данных. </li> </ol> <br /> 8. Заключительные положения <br /><br /><ol><li>Пользователь может получить любые разъяснения по интересующим вопросам, касающимся обработки его персональных данных, обратившись к Оператору с помощью электронной почты info@balyaev.ru. </li> <li> В данном документе будут отражены любые изменения политики обработки персональных данных Оператором. Политика действует бессрочно до замены ее новой версией.</li> </ol> <br /></div></div></div></div></div><script type="text/javascript">t_onReady(function(){
+var rec = document.querySelector('#rec236999653');
+if(!rec) return;
+rec.setAttribute('data-animationappear','off');
+rec.style.opacity = 1;
+t_onFuncLoad('t390_initPopup', function() {
+t390_initPopup('236999653');
+});
+});</script></div></div><!--/allrecords--><!-- Stat --><!-- Yandex.Metrika counter 56689807 --> <script type="text/javascript" data-tilda-cookie-type="analytics"> setTimeout(function(){ (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)}; m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)}) (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym"); window.mainMetrikaId = '56689807'; ym(window.mainMetrikaId , "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true,ecommerce:"dataLayer" }); }, 2000);</script><noscript><div><img src="https://mc.yandex.ru/watch/56689807" style="position:absolute; left:-9999px;" alt="" /></div></noscript> <!-- /Yandex.Metrika counter --> <script type="text/javascript">if (! window.mainTracker) { window.mainTracker = 'tilda'; }
+setTimeout(function(){ (function (d, w, k, o, g) { var n=d.getElementsByTagName(o)[0],s=d.createElement(o),f=function(){n.parentNode.insertBefore(s,n);}; s.type = "text/javascript"; s.async = true; s.key = k; s.id = "tildastatscript"; s.src=g; if (w.opera=="[object Opera]") {d.addEventListener("DOMContentLoaded", f, false);} else { f(); } })(document, window, 'd1d65e1a50f09ba375208542fb123fe4','script','https://static.tildacdn.com/js/tilda-stat-1.0.min.js');
+}, 2000); </script><!-- FB Pixel code (noscript) --><noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=433135544238648&ev=PageView&agent=pltilda&noscript=1"/></noscript><!-- End FB Pixel code (noscript) --></body></html>
